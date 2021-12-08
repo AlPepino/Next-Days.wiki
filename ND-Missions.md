@@ -32,3 +32,7 @@ This is "core" mod and it is allways required by the anothers. It consists of:
 # MOD STRUCTURE
 
 # SERVER INSTALATION
+1. Make sure to copy file "AlPepino.bikey" to keys folder
+2. Copy "NextDays" folder from addon to your server profile folder. It contains mission files for Chernarus (default missions set)
+3. Paste file content from Extras/AddToTypes.xml to your types.xml
+4. All remaining necessary files will be created at first server start
