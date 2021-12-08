@@ -40,7 +40,7 @@ Contains all mods below at once. In case you do not want to all Next-Days featur
 This is "core" mod and it is allways required by the anothers. It consists of: 
 
 * unique missions system which gives you an option to spawn mission dynamically with any structures, items or creatures  during gameplay. You can even make your own complete missions scenario. These missions type are supported now:
-  * static (non radiation) (despawning trigger is mission lifetime only)
+  * static (despawning trigger is mission lifetime only)
   * static / radiation mission (extra despawning trigger is all creatures are dead)
   * trader (extra despawning trigger is all traders are dead)
   * car accident (extra despawning trigger is the car is retaken)
@@ -54,7 +54,8 @@ This is "core" mod and it is allways required by the anothers. It consists of:
   * CZK and USD currency
   * vehicle keys
 * banking system 
-  * with multi-currency support
+  * added ATM and payment card
+  * multi-currency support
   * floating exchange rate determined by global bank balance
   * ATM accessible by payment card (withdraw, deposit, loans etc.)
   * making hunt on debtors
@@ -65,6 +66,7 @@ This is "core" mod and it is allways required by the anothers. It consists of:
   * resources managemnt of wells and fuel stations. No infinite amount of these strategic liquids anymore!
 
 ### ND-Role-Playing
+* fatigue affected by your immunity level and environment too
 * character skills
   * reputation
   * stamina
@@ -75,6 +77,12 @@ This is "core" mod and it is allways required by the anothers. It consists of:
 * medical expanding
   * option to treat diseases via NPC character
   * diagnostic yourself by blood test
+  * immunity against influenza after healing
+  * intoxication
+* expanded NPC interactions
+  * treating yourself via NPC
+  * make a rumours about yourself (incrasing/decrasing reputation)
+  * announce a reward for killing a player
 ### ND-Clans
 
 ### ND-Creatures
