@@ -2,8 +2,6 @@
 
 **Created for DayZ by AlPepino** _(version 1.0)_
 
-This is complete reworked version of my origin Next Days mod. I did it to avoid mod incompatibilities as much as possible.
-
 Next Days or its standalone plugins brings you new immersive gameplay in DayZ. It offers a lot but also require some skills to set up it correctly. 
 
 Credits to all people who supports my work. I very appreciate it. And I also need to appreciate supports you gave all community around Next Days. Especially namely:
@@ -11,5 +9,4 @@ Credits to all people who supports my work. I very appreciate it. And I also nee
 * DeadShot
 * Sovran
 
-
-
+This is complete reworked version of my origin Next Days mod. I did it to avoid mod incompatibilities as much as possible, but it has own price and not only in enormous time consumption on my side. This isn't new version of origin Next Days. This is whole new mod(s) which is based on origin Next Days. There isn't full compatibility between origin Next Days and this new version. But don't panic, main parts around missions system are same. I am sure whoever installed origin Next Days adapts on this new version very quickly. 
