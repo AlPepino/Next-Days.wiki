@@ -30,7 +30,17 @@ This is "core" mod and it is allways required by the anothers. It consists of:
 * character info panel
 
 # MOD STRUCTURE
-
+* Next-Days
+  * MissionSystem
+    * Missions
+      * MissionExample.json
+      * MissionExample_AI.json
+  * Notification
+    * Messages
+    * GameplayInfo
+  * Players
+  * Resources
+  * Trader
 # SERVER INSTALATION
 1. Make sure to copy file "AlPepino_v2.bikey" to keys folder
 2. Copy "Next-Days" folder from addon to your server profile folder. It contains mission files for Chernarus (default missions set)
