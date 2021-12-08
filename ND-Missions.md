@@ -28,3 +28,7 @@ This is "core" mod and it is allways required by the anothers. It consists of:
 * server notifications
 * gameplay info panel
 * character info panel
+
+# MOD STRUCTURE
+
+# SERVER INSTALATION
