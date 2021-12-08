@@ -31,6 +31,7 @@ This is "core" mod and it is allways required by the anothers. It consists of:
 
 # MOD STRUCTURE
 * Next-Days
+  * Exports
   * MissionSystem
     * Missions
       * MissionExample.json
