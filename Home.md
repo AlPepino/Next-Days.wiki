@@ -101,3 +101,6 @@ This is "core" mod and it is allways required by the anothers. It consists of:
 ### ND-Creatures
 * makes creatures behavior more random
 
+# COMPATIBILITY
+
+# HINTS
