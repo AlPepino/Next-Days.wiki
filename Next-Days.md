@@ -1,1 +1,0 @@
-![Next Days](https://github.com/AlPepino/Next-Days/blob/master/nd.png)
