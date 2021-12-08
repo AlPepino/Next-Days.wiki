@@ -64,7 +64,9 @@ This is "core" mod and it is allways required by the anothers. It consists of:
   * masks prevents consuming
   * vehicles management like: vehicle properties, locking/lockpicking vehicles and requiring key to engine car on
   * resources managemnt of wells and fuel stations. No infinite amount of these strategic liquids anymore!
-
+* server notifications
+* gameplay info panel
+* character info panel
 ### ND-Role-Playing
 * fatigue affected by your immunity level and environment too
 * character skills
@@ -84,6 +86,18 @@ This is "core" mod and it is allways required by the anothers. It consists of:
   * make a rumours about yourself (incrasing/decrasing reputation)
   * announce a reward for killing a player
 ### ND-Clans
-
+* creating own clan
+  * you can invite player by player interaction only
+  * setting role for your members
+  * different icon visibility with/without optic
+* basebuilding management through plot pole
+  * option to disable building out of plot pole radius
+  * option to buy vanilla DayZ building inside of your plot pole radius
+  * option to show up your base in map
+* respawning management
+  * option to buy equipments on spawn event
+  * option to select your spawn location including your base
+  * option to send message to player after respaw
 ### ND-Creatures
+* makes creatures behavior more random
 
