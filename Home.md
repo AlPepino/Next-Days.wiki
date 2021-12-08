@@ -52,11 +52,12 @@ static (non radiation)
   * ATM accessible by payment card (withdraw, deposit, loans etc.)
   * making hunt on debtors
 * basic Role-Playing
+  * option to repair items to pristine
+  * masks prevents consuming
+  * vehicles management like: vehicle properties, locking/lockpicking vehicles and requiring key to engine car on
+  * resources managemnt of wells and fuel stations. No infinite amount of these strategic liquids anymore!
 
-
-
-### ND-Role-Player
-
+### ND-Role-Playing
 ### ND-Clans
 
 ### ND-Creatures
