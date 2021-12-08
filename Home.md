@@ -24,3 +24,9 @@ Most important new added features:
 * selfinstalling trader configs
 * new currency (USD) + ATM + real banking
 * new mission type "fuelstation"
+
+**IF YOU LIKE IT YOU CAN APPRECIATE IT BY ANY [DONATE](https://paypal.me/AlPepino?locale.x=cs_CZ) , THANKS.**
+
+[![DONATE](https://i.imgur.com/jRadwdM.png)](https://paypal.me/AlPepino?locale.x=cs_CZ) 
+
+**NO REUPLOADS OR REPACKING ALLOWED. DO NOT EVEN ASK FOR IT. THE ANSWER IS NO**
