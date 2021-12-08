@@ -30,3 +30,18 @@ Most important new added features:
 [![DONATE](https://i.imgur.com/jRadwdM.png)](https://paypal.me/AlPepino?locale.x=cs_CZ) 
 
 **NO REUPLOADS OR REPACKING ALLOWED. DO NOT EVEN ASK FOR IT. THE ANSWER IS NO**
+
+# NEXT-DAYS
+
+## ND-MISSIONS
+
+### ND-MISSIONS
+
+### ND-MISSIONS
+
+## SERVER INSTALATION
+
+1. Make sure to copy file "AlPepino.bikey" to keys folder
+2. Copy "NextDays" folder from addon to your server profile folder. It contains mission files for Chernarus (default missions set)
+3. Paste file content from Extras/AddToTypes.xml to your types.xml
+4. All remaining necessary files will be created at first server start
