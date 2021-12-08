@@ -13,6 +13,12 @@ This is complete reworked version of my origin Next Days mod. I did it to avoid 
 
 Main project changes bringing more compatibilities:
 
-1. shrinked project to more compact form
-1. changed the way of saving stats in game 
-1. made own sync methods between server/client
+* shrinked project to more compact form
+* changed the way of saving stats in game 
+* made own sync methods between server/client
+
+Most important new added features:
+
+* selfinstalling trader configs
+* new currency (USD) + ATM + real banking
+* new mission type "fuelstation"
