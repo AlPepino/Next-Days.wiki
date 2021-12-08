@@ -32,8 +32,27 @@ Most important new added features:
 **NO REUPLOADS OR REPACKING ALLOWED. DO NOT EVEN ASK FOR IT. THE ANSWER IS NO**
 
 # NEXT-DAYS
-Contains all mods below.
+
+Contains all mods below at once. In case you do not want to all Next-Days features you can make your own selection by using mods below separately.
+
 ## ND-MISSIONS
+
+This is "core" mod and it is allways required by the anothers. It consists of: 
+
+* unique missions system which gives you an option to spawn mission dynamic with any structures, items or creatures  during gameplay. You can even make your own complete missions scenario. These missions type are supported now:
+* * static (non radiation)
+** radiation
+** trader
+** car accident 
+** fuel station
+* trader system which works like in real. Traders has own cash and supplies.
+* banking system 
+** with multi-currency support
+** floating exchange rate determined by global bank balance
+** ATM accessible by payment card (withdraw, deposit, loans etc.)
+** making hunt on debtors
+
+
 
 ### ND-Role-Player
 
