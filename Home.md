@@ -35,7 +35,7 @@ Most important new added features:
 
 Contains all mods below at once. In case you do not want to all Next-Days features you can make your own selection by using mods below separately.
 
-## ND-MISSIONS
+## [ND-MISSIONS](https://github.com/AlPepino/Next-Days/wiki/ND Missions)
 
 This is "core" mod and it is allways required by the anothers. It consists of: 
 
