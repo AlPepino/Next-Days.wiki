@@ -6,7 +6,7 @@ This is complete reworked version of my origin Next Days mod. I did it to avoid 
 
 Next Days or its standalone plugins brings you new immersive gameplay in DayZ. It offers a lot but also require some skills to set up it correctly. 
 
-Credits to all people who supports my work. I very appreciate all helps you gave me or all community around Next Days either. Especially namely:
+Credits to all people who supports my work. I very appreciate it. And I also need to appreciate supports you gave all community around Next Days. Especially namely:
 
 * DeadShot
 * Sovran
