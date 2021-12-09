@@ -24,4 +24,4 @@ takes any positive integer which represents damage to lockpick after force openi
 
 ### InitVehiclesProperties
 
-takes values 0/1, disable/enable expanded vehicle properties which is defined in 
+takes values 0/1, disable/enable expanded vehicle properties defined in [ND_0_RP_vehicles_settings.json](https://github.com/AlPepino/Next-Days/wiki/ND_0_RP_vehicles_settings.json)
