@@ -64,4 +64,11 @@ takes values 0/1, disable/enable contamination food. Beware of that food cannot 
 
 ### RadiationLimitDegradingAttachments
 
-takes any positive integer which represents minimal radiation strength to start degrading player's attachments in Sv/h. It is very usefull for players to set it up to same value like GeigerSoundEffect_Radiation_Medium or GeigerSoundEffect_Radiation_High
+takes any positive integer which represents minimal radiation strength to start degrading player's attachments in Sv/h. 0 means no damage. It is very usefull for players to set it up to same value like GeigerSoundEffect_Radiation_Medium or GeigerSoundEffect_Radiation_High
+
+### DamageToAttachmentsCoef
+### DamageToAttachmentsExponent
+
+takes any positive real number. 
+
+> Final damage to attachment = ( RadiationLimitDegradingAttachments - RADIATION ) ^ DamageToAttachmentsExponent * DamageToAttachmentsCoef.
