@@ -14,7 +14,7 @@ takes values 0/1, disable/enable server and mission notification.
 
 takes any positive integer which represents shown messages at once.
 
-### ShowMissionRadius
+### MessageDisplayedMinimalFor
 
 takes string value, which represents label for safe zone area. Leaving empty disable this option.
 
