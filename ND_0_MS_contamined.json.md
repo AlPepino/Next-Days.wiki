@@ -29,3 +29,31 @@ takes any positive integer which represents max value of medium radiation in gam
 ### GeigerSoundEffect_Radiation_High
 
 takes any positive integer which represents max value of high radiation in game. Orange pointer in game while measuring radiation by Geiger-Counter. Any value above this is represented by red pointer.
+
+### EfficiencyNBCbyState
+
+takes an array of five positive float number which represents NBC efficiency for all state. First element represent "pristine" etc.
+
+### WaterDrainInRadiationPerSec
+
+takes any positive integer which represents top water loss while staying in radiation per second. Maximal player hydration is 5000. 
+
+### RadiationCapForCalc
+
+takes any positive integer which represents radiation level for reaching maximum water loss per second.
+
+### ArmorRatioNBCforWaterDrain
+
+takes any positive real number which represents armor ratio protection against water loss in case of 100 % radiation protection.
+
+### HeadgearsDetermineBodyProtection
+
+takes values 0/1, disable/enable this option. Enable means that the just headgears stuff determine body protection (mask + hood + filter).
+
+### NotRequiredFilterForRadiation
+
+takes values 0/1, disable/enable filter requirement to achieve full protection against radiation.
+
+### RadiationLimitToContamineItems
+
+takes any positive integer which represents minimal radiation strength to contamine player's stuff in Sv/h. It is very usefull for players to set it up to same value like GeigerSoundEffect_Radiation_Low or GeigerSoundEffect_Radiation_Medium
