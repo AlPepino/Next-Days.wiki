@@ -1,4 +1,5 @@
 `{`
+
     `"RequiresWalkieTalkie": 1,`
     `"ShowPlayersOnMap": 1,`
     `"SetMapPositionToPlayer": 0,`
