@@ -33,7 +33,7 @@ This is "core" mod and it is allways required by the anothers. It consists of:
 
 > I added tag for each folder/file in this structure to make you clear which folder/file is created automatically [A] and wchich one manually [M]. 
 
-* Next-Days
+* Next-Days [A]
   * Exports [A]
   * MissionSystem [A]
     * Missions [A]
@@ -45,15 +45,37 @@ This is "core" mod and it is allways required by the anothers. It consists of:
       * Example_FuelStation.json [M]
     * MissionsList.json [M]
     * ProtectionBonuses.json [A]
-    * MissionsLootTable [M]
+    * MissionsLootTable.json [M]
+    * Vehicles.json [M]
   * Notification [A]
-    * InfoSites
-    * Messages
-  * Players
-    * BankAccounts
-    * PlayersID
-  * Resources
+    * InfoSites [A]
+      * m0_ENG.txt [A]
+      * m1_ENG.txt [A]
+      * m2_ENG.txt [A]
+      * m3_ENG.txt [A]
+      * m4_ENG.txt [A]
+      * sites.json [A]
+    * Messages [A]
+      * messagees.json [A]
+  * Players [A]
+    * BankAccounts [A]
+      * 1.json [A]
+      * BankBalance.json [A]
+      * PlayersBalance.json [A]
+    * PlayersID [A]
+      * PlayersID.json [A]
+    * 01234567890123456.json
+  * Resources [A]
+    * Fuelstations[A]
+      * 12344.json [A]
+    * Wells[A]
+      * 12345.json [A]
   * Trader
+    * Categories_NOTSYNC.json [A]
+    * Items_NOTSYNC.json [A]
+    * Stock_1.json [A]
+    * Stock_2.json [A]
+    * Stock_3.json [A]
 # SERVER INSTALATION
 1. Make sure to copy file "AlPepino_v2.bikey" to keys folder
 2. Copy "Next-Days" folder from addon to your server profile folder. It contains mission files for Chernarus (default missions set)
