@@ -57,3 +57,11 @@ takes values 0/1, disable/enable filter requirement to achieve full protection a
 ### RadiationLimitToContamineItems
 
 takes any positive integer which represents minimal radiation strength to contamine player's stuff in Sv/h. It is very usefull for players to set it up to same value like GeigerSoundEffect_Radiation_Low or GeigerSoundEffect_Radiation_Medium
+
+### EnableFoodDecontamination
+
+takes values 0/1, disable/enable contamination food. Beware of that food cannot be decontaminated.
+
+### RadiationLimitDegradingAttachments
+
+takes any positive integer which represents minimal radiation strength to start degrading player's attachments in Sv/h. It is very usefull for players to set it up to same value like GeigerSoundEffect_Radiation_Medium or GeigerSoundEffect_Radiation_High
