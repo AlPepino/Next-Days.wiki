@@ -80,13 +80,13 @@ This is "core" mod and it is allways required by the anothers. It consists of:
 * * * Stock_3.json [A]
 * * [ND_0_MS.json](https://github.com/AlPepino/Next-Days/wiki/ND_0_MS.json) [A]
 * * [ND_0_MS_contamined.json](https://github.com/AlPepino/Next-Days/wiki/ND_0_MS_contamined.json) [A]
-* * ND_0_MS_trader.json [A] 
-* * ND_0_notf.json [A] 
-* * ND_0_Resources.json [A] 
-* * ND_0_RP_players.json [A] 
-* * ND_0_RP_vehicles.json [A] 
-* * ND_0_RP_vehicles_settings.json [A] 
-* * ND_version.json [A] 
+* * [ND_0_MS_trader.json](https://github.com/AlPepino/Next-Days/wiki/ND_0_MS_trader.json) [A] 
+* * [ND_0_notf.json](https://github.com/AlPepino/Next-Days/wiki/ND_0_notf.json) [A] 
+* * [ND_0_Resources.json](https://github.com/AlPepino/Next-Days/wiki/ND_0_Resources.json) [A]
+* * [ND_0_RP_players.json](https://github.com/AlPepino/Next-Days/wiki/ND_0_RP_players.json) [A]
+* * [ND_0_RP_vehicles.json](https://github.com/AlPepino/Next-Days/wiki/ND_0_RP_vehicles.json) [A]
+* * [ND_0_RP_vehicles_settings.json](https://github.com/AlPepino/Next-Days/wiki/ND_0_RP_vehicles_settings.json) [A] 
+* * [ND_version.json](https://github.com/AlPepino/Next-Days/wiki/ND_version.json) [A] 
 
 ***
 
