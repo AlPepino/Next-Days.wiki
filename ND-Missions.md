@@ -31,15 +31,24 @@ This is "core" mod and it is allways required by the anothers. It consists of:
 
 # MOD STRUCTURE
 * Next-Days
-  * Exports
-  * MissionSystem
-    * Missions
-      * MissionExample.json
-      * MissionExample_AI.json
-  * Notification
+  * Exports [A]
+  * MissionSystem [A]
+    * Missions [A]
+      * Example_Static.json [M]
+      * Example_Static_AI.json [M]
+      * Example_Radiation.json [M]
+      * Example_CarAccident.json [M]
+      * Example_Trader.json [M]
+      * Example_FuelStation.json [M]
+    * MissionsList.json [M]
+    * ProtectionBonuses.json [A]
+    * MissionsLootTable [M]
+  * Notification [A]
+    * InfoSites
     * Messages
-    * GameplayInfo
   * Players
+    * BankAccounts
+    * PlayersID
   * Resources
   * Trader
 # SERVER INSTALATION
