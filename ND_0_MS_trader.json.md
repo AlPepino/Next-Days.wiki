@@ -67,3 +67,16 @@ takes any positive real number which represents price ratio in case of burned st
 ### FoodRotten
 
 takes any positive real number which represents price ratio in case of rotten state (meat)
+
+### LiquidPricelist
+
+takes an mapped array where key is a ID of liquid and element represents price of liquid per ml
+
+Important keys:
+
+* 512 - water
+* 2048 - vodka
+* 4096 - beer
+* 8192 - gasoline
+
+If this array is set up then you get extra money for bottle content
