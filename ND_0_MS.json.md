@@ -4,8 +4,28 @@ takes values 0/1, disable/enable requirement to having working walkie-talkie to 
 
 ### ShowPlayersOnMap
 
-takes values 0/1, disable/enable marking your position into map
+takes values 0/1, disable/enable marking your position into map.
 
 ### SetMapPositionToPlayer
 
-takes values 0/1, disable/enable zooming map to your current position. Most probably not compatible with custom map mods.
+takes values 0/1, disable/enable zooming map to your current position. Most probably not compatible with some custom map mods.
+
+### ShowMissionRadius
+
+takes values 0/1, disable/enable showing dangerous/safe mission radius in map
+
+### ShowMissionRadius
+
+takes string value, which represents label for safe zone area. Leaving empty disable this option.
+
+### EnableSafePosition
+
+takes values 0/1, disable/enable using safe position for vanilla contamined area. In case of spawning in that zone you are immediately teleported to safe location.
+
+### UseDefaultSafePosition
+
+takes values 0/1, disable/enable using vanilla vector array of safe positions to teleporting 
+
+### SafePositions
+
+array of positions (x,y). This is an alternative to declare new safe positions in case of teleporting from dangerous position to safe one.
