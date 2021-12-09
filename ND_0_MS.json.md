@@ -1,6 +1,6 @@
-`{`
+`{
 
-    `"RequiresWalkieTalkie": 1,`
+    "RequiresWalkieTalkie": 1,`
     `"ShowPlayersOnMap": 1,`
     `"SetMapPositionToPlayer": 0,`
     `"ShowMissionRadius": 1,`
