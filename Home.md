@@ -2,9 +2,9 @@
 
 **Created for DayZ by AlPepino** _(version 1.0)_
 
-Next Days or its standalone plugins brings you new immersive gameplay in DayZ. It offers a lot but also require some skills to set up it correctly. 
+> Next Days or its standalone plugins brings you new immersive gameplay in DayZ. It offers a lot but also require some skills to set up it correctly. 
 
-Credits to all people who supports my work. I very appreciate it. And I also need to appreciate supports you gave all community around Next Days. Especially namely:
+> Credits to all people who supports my work. I very appreciate it. And I also need to appreciate supports you gave all community around Next Days. Especially namely:
 
 * DeadShot
 * Sovran
