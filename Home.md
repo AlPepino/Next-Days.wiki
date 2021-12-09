@@ -39,6 +39,8 @@ Most important new added features:
 
 **NO REUPLOADS OR REPACKING ALLOWED. DO NOT EVEN ASK FOR IT. THE ANSWER IS NO**
 
+***
+
 # NEXT-DAYS
 
 Contains all mods below at once. In case you do not want to all Next-Days features you can make your own selection by using mods below separately.
@@ -109,6 +111,10 @@ This is "core" mod and it is allways required by the anothers. It consists of:
 ### ND-Creatures
 * makes creatures behavior more random
 
+***
+
 # COMPATIBILITY
+
+***
 
 # HINTS
