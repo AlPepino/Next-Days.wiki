@@ -76,6 +76,12 @@ This is "core" mod and it is allways required by the anothers. It consists of:
 * * * Stock_1.json [A]
 * * * Stock_2.json [A]
 * * * Stock_3.json [A]
+* * ND_0_MS.json [A]
+* * ND_0_MS_contamined.json [A]
+* * 
+* * 
+* * 
+* * 
 # SERVER INSTALATION
 1. Make sure to copy file "AlPepino_v2.bikey" to keys folder
 2. Copy "Next-Days" folder from addon to your server profile folder. It contains mission files for Chernarus (default missions set)
