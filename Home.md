@@ -50,11 +50,11 @@ Contains all mods below at once. In case you do not want to all Next-Days featur
 This is "core" mod and it is allways required by the anothers. It consists of: 
 
 * unique missions system which gives you an option to spawn mission dynamically with any structures, items or creatures  during gameplay. You can even make your own complete missions scenario. These missions type are supported now:
-  * static (despawning trigger is mission lifetime only)
-  * static / radiation mission (extra despawning trigger is all creatures are dead)
-  * trader (extra despawning trigger is all traders are dead)
-  * car accident (extra despawning trigger is the car is retaken)
-  * fuel station (extra despawning trigger is the fuel reserves are drained)
+  * static (despawning trigger: mission lifetime)
+  * static / radiation mission (extra despawning trigger: all creatures are dead)
+  * trader (extra despawning trigger: all traders are dead)
+  * car accident (extra despawning trigger: the car is retaken)
+  * fuel station (extra despawning trigger: the fuel reserves are drained)
 * radiation
   * items to helping survive in radiation like anti-radiation pills, Geiger-Counter
   * radiation diseases
