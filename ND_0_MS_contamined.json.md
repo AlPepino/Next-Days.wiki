@@ -18,18 +18,14 @@ takes any positive integer which represents radiation doses reduction per second
 
 takes any positive real number which represents natural reduce radiation doses in body per second in Sv/h
 
-### ShowMissionRadius
+### GeigerSoundEffect_Radiation_Low
 
-takes string value, which represents label for safe zone area. Leaving empty disable this option.
+takes any positive integer which represents max value of low radiation in game. White pointer in game while measuring radiation by Geiger-Counter.
 
-### EnableSafePosition
+### GeigerSoundEffect_Radiation_Medium
 
-takes values 0/1, disable/enable using safe position for vanilla contamined area. In case of spawning in that zone you are immediately teleported to safe location.
+takes any positive integer which represents max value of medium radiation in game. Yellow pointer in game while measuring radiation by Geiger-Counter.
 
-### UseDefaultSafePosition
+### GeigerSoundEffect_Radiation_High
 
-takes values 0/1, disable/enable using vanilla vector array of safe positions to teleporting 
-
-### SafePositions
-
-array of positions (x,y). This is an alternative to declare new safe positions in case of teleporting from dangerous position to safe one.
+takes any positive integer which represents max value of high radiation in game. Orange pointer in game while measuring radiation by Geiger-Counter. Any value above this is represented by red pointer.
