@@ -9,6 +9,14 @@ Credits to all people who supports my work. I very appreciate it. And I also nee
 * DeadShot
 * Sovran
 
+And also I would like to thanks all these people who helping me with beta testing:
+
+* DeadShot
+* Sovran
+* Baron
+* AMaster
+* freddycruge1
+
 This is complete reworked version of my origin Next Days mod. I did it to avoid mod incompatibilities as much as possible, but it has own price and not only in enormous time consumption on my side. This isn't new version of origin Next Days. This is whole new mod(s) which is based on origin Next Days. There isn't full compatibility between origin Next Days and this new version. But don't panic, main parts around missions system are same. I am sure whoever installed origin Next Days adapts on this new version very quickly. 
 
 ![Scheme](https://github.com/AlPepino/Next-Days/blob/main/ModScheme.png)
