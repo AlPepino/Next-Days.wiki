@@ -78,7 +78,7 @@ This is "core" mod and it is allways required by the anothers. It consists of:
 * * * Stock_1.json [A]
 * * * Stock_2.json [A]
 * * * Stock_3.json [A]
-* * ND_0_MS.json [A]
+* * [ND_0_MS.json](https://github.com/AlPepino/Next-Days/wiki/ND_0_MS.json) [A]
 * * ND_0_MS_contamined.json [A]
 * * ND_0_MS_trader.json [A] 
 * * ND_0_notf.json [A] 
