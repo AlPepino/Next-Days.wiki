@@ -27,3 +27,43 @@ takes any positive integer which represents player's deposit limit.
 ### PlayerLoanLimit
 
 takes any positive integer which represents player's loan limit. Final loan limit is determined by minimal value of PlayerLoanLimit and BankLoanLimitPerAssets.  
+
+### NoKeyForBoughtVehicle
+
+takes values 0/1, disable/enable spawning vehicle key when buing some car.
+
+### KillZombiesWhileAttackAtTrader
+
+takes values 0/1, disable/enable killing zombie attacked you while staying in safe zone (works just in case when is ON god mode).
+
+### ShowAvailableItemInStock
+
+takes values 0/1, disable/enable showing available items in trader stock.
+
+### ShowItemsWithNoStock
+
+takes values 0/1, disable/enable showing goods in case of zero stock.
+
+### FoodRaw
+
+takes any positive real number which represents price ratio in case of raw state (meat)
+
+### FoodBaked
+
+takes any positive real number which represents price ratio in case of baked state (meat)
+
+### FoodBoiled
+
+takes any positive real number which represents price ratio in case of boiled state (meat)
+
+### FoodDried
+
+takes any positive real number which represents price ratio in case of dried state (meat)
+
+### FoodBurned
+
+takes any positive real number which represents price ratio in case of burned state (meat)
+
+### FoodRotten
+
+takes any positive real number which represents price ratio in case of rotten state (meat)
