@@ -29,6 +29,8 @@ This is "core" mod and it is allways required by the anothers. It consists of:
 * gameplay info panel
 * character info panel
 
+***
+
 # MOD STRUCTURE
 
 > I added tag for each folder/file in this structure to make you clear which folder/file is created automatically [A] and wchich one manually [M]. 
