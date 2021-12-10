@@ -49,8 +49,6 @@
 * * * [Items_NOTSYNC.json](https://github.com/AlPepino/Next-Days/wiki/Items_NOTSYNC.json) [A]
 * * * [Items.json](https://github.com/AlPepino/Next-Days/wiki/Items.json) [M]
 * * * [Stock_1.json](https://github.com/AlPepino/Next-Days/wiki/Stock_1.json) [A]
-* * * [Stock_2.json](https://github.com/AlPepino/Next-Days/wiki/Stock_2.json) [A]
-* * * [Stock_3.json](https://github.com/AlPepino/Next-Days/wiki/Stock_3.json) [A]
 * * [ND_0_MS.json](https://github.com/AlPepino/Next-Days/wiki/ND_0_MS.json) [A]
 * * [ND_0_MS_contamined.json](https://github.com/AlPepino/Next-Days/wiki/ND_0_MS_contamined.json) [A]
 * * [ND_0_MS_trader.json](https://github.com/AlPepino/Next-Days/wiki/ND_0_MS_trader.json) [A] 
