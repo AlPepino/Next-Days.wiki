@@ -34,16 +34,30 @@ Currently available currencies:
 
 ### Cash
 
+takes integer representing trader cash.
+
 ### CashAddingPerRestock
+
+takes integer representing added cash per restock evenent. Cash can be added up to range "CashOptimal".
 
 ### CashMinimal
 
+takes integer representing minimum threshold to revaluate prices.
+
 ### CashOptimal
+
+takes integer representing minimum threshold to revaluate prices.
 
 ### CashAffectsPrices
 
+takes real number. See below for more detail.
+
 ### PricelistRatioHero
 
+takes real number representing ratio for changing prices in case of hero character. Default value 1 means default prices. _(It works in ND-Role-Player)_
+
 ### PricelistRatioBandit
+
+takes real number representing ratio for changing prices in case of bandit character. Default value 1 means default prices. _(It works in ND-Role-Player)_
 
 ### Stock
