@@ -8,7 +8,7 @@ takes any integer. Must be unique.
 
 ### Tag
 
-takes string value, which represents label for whole group set. It is used for declaring available categories at trader.
+takes string value, which represents label for whole group set. It is used for declaring available categories at trader ( [Example_Trader.json](https://github.com/AlPepino/Next-Days/wiki/Example_Trader.json) ).
 
 ### Groups
 
