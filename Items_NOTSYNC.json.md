@@ -3,77 +3,35 @@
 1. This data is used for creating traders warehouses. It is also generated automatically at first server run or adding new trader mission too ([Example_Trader.json](https://github.com/AlPepino/Next-Days/wiki/Example_Trader.json)).
 1. It isn't synchronized to client. Any overriding must be done manually through file [Items.json](https://github.com/AlPepino/Next-Days/wiki/Items.json)
 
+### Name
+
+takes string value representing className of item
+
 ### CategoryID
 
-takes any integer. Must be unique.
+takes any integer representing category ID.
 
-### Tag
+### Price
 
-takes string value, which represents label for whole group set. It is used for declaring available categories at trader ([Example_Trader.json](https://github.com/AlPepino/Next-Days/wiki/Example_Trader.json)).
+takes any integer representing default item price. This price is set up in default game currency (CZK). Any other prices are recalculated via exchange rate.
 
-### Groups
+### CanBuy
 
-takes string value, which represents group name (level 0 at trader menu)
+takes 0/1 (disable/enable) option to buy this item at all traders
 
-### Category
+### CanSell
 
-takes string value, which represents category name (level 1 at trader menu)
+takes 0/1 (disable/enable) option to sell this item at all traders
 
-### SubCategory
+### RequiredReputation
 
-takes string value, which represents subcategory name (level 0 at trader menu)
+takes any positive integer representing required reputation level to buy this item. _(Used in ND-Role-Playing mod)_
 
-### Restock
+### ReputationRatioSelling
 
-takes positive integer representing added item per restocking event. 0 means no restocking = realistic model.
+takes any positive real number representing ratio of gained reputation bonus after selling item. _(Used in ND-Role-Playing mod)_
 
-### RestockCap
+### ReputationRatioBuying
 
-takes positive integer representing restocking cap. 
+takes any positive real number representing ratio of gained reputation bonus after buzing item. _(Used in ND-Role-Playing mod)_
 
-### StockCap
-
-takes positive integer representing warehouse cap. 
-
-### SellingRatioMin
-
-takes positive real number. See below how is used in "price calculation"
-
-### SellingRatioMax
-
-takes positive real number. See below how is used in "price calculation"
-
-### BuingRatioMin
-
-takes positive real number. See below how is used in "price calculation"
-
-
-***
-
-**Price calculation**
-
-* BP = _final buing price_
-* SP = _final selling price_
-* PoI = _default price of item from TraderItemsPrices.json_
-* CoI = _count of item in storage from TraderStock.json_
-* Dis = _discount determined by player's reputation level. It is calculated on condition when sellingRatioMin != 0_
-
-> if (stockCap == 0)
-
-`BP = PoI * (1 - Dis) * quantity * health`
-
-`SP = PoI * (SellingRatioMin + Dis) * quantity * health`
-
-> if (stockCap > 0)
-
-`PRICE = PoI - CoI * (((1 - BuingRatioMin) * PoI) / stockCap)`
-
-`BP = PRICE * (1 - Dis) * quantity * health`
-
-`maxSP = SellingRatioMax * PRICE`
-
-`minSP = SellingRatioMin * PRICE`
-
-`SP =  maxSP - CoI * (maxSP - minSP) /  stockCap`
-
-`SP =  SP * (1 + Dis) * quantity * health`
