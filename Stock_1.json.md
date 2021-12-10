@@ -1,4 +1,4 @@
-This is most important trader config file. It is generated at first server run by your traders missions ([Example_Trader.json](https://github.com/AlPepino/Next-Days/wiki/Example_Trader.json))
+This is most important trader config file. It is generated at first server run by your traders missions ([Example_Trader.json](https://github.com/AlPepino/Next-Days/wiki/Example_Trader.json)). 1 in file name means trader ID.
 
 ### RequiredCharacterTraits
 
@@ -63,3 +63,19 @@ takes real number representing ratio for changing prices in case of bandit chara
 ### Stock
 
 takes mapped integer array. The key is a className of item. The element represents count item on stock. Trader can only buy/sell items which is declared it this array. This array is declared according setting trader in mission ([Example_Trader.json](https://github.com/AlPepino/Next-Days/wiki/Example_Trader.json)). You can also add item manually here.
+
+***
+
+**Price revaluation**
+
+Is enabled when CashAffectsPrices <> 0
+
+> if (traderCash > CashMinimal &&  traderCash < CashOptimal) then the prices are unchanged
+
+> if (traderCash <= CashMinimal)
+
+`PRICE = defaultPrice * (1 - CashAffectsPrices)`
+
+> if (traderCash >= CashOptimal)
+
+`PRICE = defaultPrice * (1 + CashAffectsPrices)`
