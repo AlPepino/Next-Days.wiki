@@ -1,1 +1,1 @@
-f
+This is most important trader config file. This file is generated at first server run and through your traders missions 
