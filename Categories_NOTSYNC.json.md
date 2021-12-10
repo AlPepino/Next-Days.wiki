@@ -8,7 +8,7 @@ takes any integer. Must be unique.
 
 ### Tag
 
-ID category.
+takes string value, which represents label for whole group set. It is used for declaring available categories at trader.
 
 ### Groups
 
