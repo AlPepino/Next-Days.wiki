@@ -8,6 +8,7 @@ Credits to all people who supports my work. I very appreciate it. And I also nee
 
 * DeadShot
 * Sovran
+* Sapphire
 
 And also I would like to thanks all these people who helping me with beta testing:
 
