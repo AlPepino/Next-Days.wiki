@@ -1,3 +1,3 @@
-1. This trader categories config file is created manually. It must have same structure like [Categories.json](https://github.com/AlPepino/Next-Days/wiki/Categories.json).
-1. It contains all default available trader categories in one array. 
-1. It isn't synchronized to client. Any overriding must be done through manually created config file [Categories.json](https://github.com/AlPepino/Next-Days/wiki/Categories.json)
+1. This trader categories config file `Categories.json` is created manually. It must have same structure like [Categories_NOTSYNC.json](https://github.com/AlPepino/Next-Days/wiki/Categories_NOTSYNC.json).
+1. It contains all overridden categories by you.
+1. It is synchronized to client! 
