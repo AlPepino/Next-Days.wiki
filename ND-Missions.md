@@ -77,7 +77,7 @@ This is "core" mod and it is allways required by the anothers. It consists of:
 * * * Wells[A]
 * * * * 12345.json [A]
 * * Trader
-* * * Categories_NOTSYNC.json [A]
+* * * [Categories_NOTSYNC.json](https://github.com/AlPepino/Next-Days/wiki/Categories_NOTSYNC.json) [A]
 * * * Items_NOTSYNC.json [A]
 * * * Stock_1.json [A]
 * * * Stock_2.json [A]
