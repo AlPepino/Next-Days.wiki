@@ -43,7 +43,7 @@ This is "core" mod and it is allways required by the anothers. It consists of:
 * * * * Example_Static_AI.json [M]
 * * * * Example_Radiation.json [M]
 * * * * Example_CarAccident.json [M]
-* * * * Example_Trader.json [M]
+* * * * [Example_Trader.json](https://github.com/AlPepino/Next-Days/wiki/Example_Trader.json) [M]
 * * * * Example_FuelStation.json [M]
 * * * * Example_ScenarioA.json [M]
 * * * * Example_ScenarioA1.json [M]
