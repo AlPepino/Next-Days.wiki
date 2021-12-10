@@ -61,3 +61,5 @@ takes real number representing ratio for changing prices in case of hero charact
 takes real number representing ratio for changing prices in case of bandit character. Default value 1 means default prices. _(It works in ND-Role-Player)_
 
 ### Stock
+
+takes mapped integer array. The key is a className of item. The element represents count item on stock. Trader can only buy/sell items which is declared it this array. This array is declared according setting trader in mission ([Example_Trader.json](https://github.com/AlPepino/Next-Days/wiki/Example_Trader.json)). You can also add item manually here.
