@@ -72,6 +72,8 @@ Is enabled when CashAffectsPrices <> 0
 
 > if (traderCash > CashMinimal &&  traderCash < CashOptimal) then the prices are unchanged
 
+`PRICE = defaultPrice`
+
 > if (traderCash <= CashMinimal)
 
 `PRICE = defaultPrice * (1 - CashAffectsPrices)`
