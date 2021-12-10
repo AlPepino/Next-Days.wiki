@@ -2,9 +2,35 @@ This is most important trader config file. It is generated at first server run b
 
 ### RequiredCharacterTraits
 
+takes integer representing required character trait. 
+
+Available traits: 
+
+* 0 - all
+* 1 - hero
+* 2 - bandit
+
 ### EnabledInteractions
 
+takes integer representing available NPC interactions. 
+
+Final number must be sum of these numbers: 
+
+* 0 - all contexts menu
+* 1 - buing
+* 2 - selling
+* 4 - buing/selling through bank account 
+* 8 - medical examinations
+* 16 - spreading rumours
+
 ### CurrencyID
+
+takes integer representing trader currency.
+
+Currently available currencies:
+
+* 0 - CZK 
+* 1 - USD - default exchange rate is 1 USD / 20 CZK. Real exchange rate in game depends on bank reserves of these currencies.
 
 ### Cash
 
