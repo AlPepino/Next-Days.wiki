@@ -40,9 +40,9 @@
 * * * 01234567890123456.json
 * * Resources [A]
 * * * Fuelstations[A]
-* * * * 12344.json [A]
+* * * * [12344.json](https://github.com/AlPepino/Next-Days/wiki/12344.json) [A]
 * * * Wells[A]
-* * * * 12345.json [A]
+* * * * [12345.json](https://github.com/AlPepino/Next-Days/wiki/12345.json) [A]
 * * Trader [A]
 * * * [Categories_NOTSYNC.json](https://github.com/AlPepino/Next-Days/wiki/Categories_NOTSYNC.json) [A]
 * * * [Categories.json](https://github.com/AlPepino/Next-Days/wiki/Categories.json) [M]
