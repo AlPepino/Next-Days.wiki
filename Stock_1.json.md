@@ -16,7 +16,7 @@ takes integer representing available NPC interactions.
 
 Final number must be sum of these numbers: 
 
-* 0 - all contexts menu
+* 0 - no context menu
 * 1 - buing
 * 2 - selling
 * 4 - buing/selling through bank account 
