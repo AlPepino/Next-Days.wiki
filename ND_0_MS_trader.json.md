@@ -26,6 +26,7 @@ takes integer arry where first element means base reward for hunter, seconds ele
 Total reward = base + variable. 
 
 E.G: 
+
 debt = 100000;  
 BankRewardForWantedPerson = {5000, 1};
 
