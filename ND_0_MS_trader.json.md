@@ -20,6 +20,17 @@ takes any positive real number which represents loan interest per day. In case o
 
 = period count * BankLoanInterestPerDay ^ -0.2
 
+### BankRewardForWantedPerson
+
+takes integer arry where first element means base reward for hunter, seconds element means % of amounts due (variable). 
+Total reward = base + variable. 
+
+E.G: 
+debt = 100000;  
+BankRewardForWantedPerson = {5000, 1};
+
+total reward for hunter = 5000 + 1/100 * 100000
+
 ### PlayerDepositLimit
 
 takes any positive integer which represents player's deposit limit.
