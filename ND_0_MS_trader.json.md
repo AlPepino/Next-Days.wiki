@@ -22,7 +22,7 @@ takes any positive real number which represents loan interest per day. In case o
 
 ### BankRewardForWantedPerson
 
-takes integer arry where first element means base reward for hunter, seconds element means % of amounts due (variable). 
+takes integer array where first element means base reward for hunter, seconds element means % of amounts due (variable). 
 Total reward = base + variable. 
 
 e.g: 
