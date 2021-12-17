@@ -25,7 +25,7 @@ takes any positive real number which represents loan interest per day. In case o
 takes integer arry where first element means base reward for hunter, seconds element means % of amounts due (variable). 
 Total reward = base + variable. 
 
-E.G: 
+e.g: 
 
 debt = 100000;  
 BankRewardForWantedPerson = {5000, 1};
