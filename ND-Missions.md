@@ -1,6 +1,6 @@
 # MOD SCHEME
 
-
+![Scheme](https://github.com/AlPepino/Next-Days/blob/main/ND_Missions_scheme.png)
 
 # MOD FEATURES
 
