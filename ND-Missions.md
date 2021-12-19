@@ -1,4 +1,4 @@
-This mod is a successor of my older mod Radiation Zone. It brings more mod compatibility and improve all features as well. It offers a lot but also require some skills to set up it correctly. 
+This mod is a successor of my previous mod Radiation Zone. It brings more mod compatibility and improve all features as well. It offers a lot but also require some skills to set up it correctly. 
 
 Unfortunately  there is no back compatibility with Radiation Zone or Next Days either! And definitely don't run these mods together!
 
