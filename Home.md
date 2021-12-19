@@ -51,34 +51,7 @@ Contains all mods below at once. In case you do not want to all Next-Days featur
 
 This is "core" mod and it is allways required by the anothers. It consists of: 
 
-* unique missions system which gives you an option to spawn mission dynamically with any structures, items or creatures  during gameplay. You can even make your own complete missions scenario. These missions type are supported now:
-  * static (despawning trigger: mission lifetime)
-  * static / radiation mission (extra despawning trigger: all creatures are dead)
-  * trader (extra despawning trigger: all traders are dead)
-  * car accident (extra despawning trigger: the car is retaken)
-  * fuel station (extra despawning trigger: the fuel reserves are drained)
-* radiation
-  * items to helping survive in radiation like anti-radiation pills, Geiger-Counter
-  * radiation diseases
-  * contaminated items (contaminated water) while staying in radiation zone. Decontamination items by shower
-  * degrading items while staying in very strong radiation zone
-* trader system which works like in real. Traders has own cash and supplies
-  * CZK and USD currency
-  * vehicle keys
-* banking system 
-  * added ATM and payment card
-  * multi-currency support
-  * floating exchange rate determined by global bank balance
-  * ATM accessible by payment card (withdraw, deposit, loans etc.)
-  * making hunt on debtors
-* basic Role-Playing
-  * option to repair items to pristine
-  * masks prevents consuming
-  * vehicles management like: vehicle properties, locking/lockpicking vehicles and requiring key to engine car on
-  * resources managemnt of wells and fuel stations. No infinite amount of these strategic liquids anymore!
-* server notifications
-* gameplay info panel
-* character info panel
+
 ### ND-Role-Playing
 * fatigue affected by your immunity level and environment too
 * character skills
