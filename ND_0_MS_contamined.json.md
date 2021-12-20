@@ -1,3 +1,7 @@
+### ZombiesResistToxicity
+
+takes values 0/1, disable/enable resist against toxicity
+
 ### RadiationAffectsNVG
 
 takes values 0/1, disable/enable interference of NVG in case of entering radiation zone
