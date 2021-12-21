@@ -1,0 +1,1 @@
+Some info to player. There can be used some basic HTML tags.
