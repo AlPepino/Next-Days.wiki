@@ -62,12 +62,12 @@ Learn more about this mod [here](https://github.com/AlPepino/Next-Days/wiki/ND-M
 
 ### [ND-Clans](https://github.com/AlPepino/Next-Days/wiki/ND-Clans) NOT RELEASED YET
 
-### [ND-Creatures](https://github.com/AlPepino/Next-Days/wiki/ND-Creatures)
+### [ND-Creatures](https://github.com/AlPepino/Next-Days/wiki/ND-Creatures) NOT RELEASED YET
 
 
 ***
 
-# COMPATIBILITY
+# COMPATIBILITY 
 
 ***
 
