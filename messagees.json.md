@@ -14,7 +14,7 @@ message for player
 
 ### Time
 
-3 elements array [hh/mm/ss]. This variable can be also set in this way:
+3 elements array [hh,mm,ss]. This variable can be also set in this way:
 
 * [-3,0,0] - message is shown just once on connect
 * [-2,0,0] - message is shown just every spawn
