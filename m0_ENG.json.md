@@ -1,1 +1,1 @@
-Some info to player. There can be used some basic HTML tags.
+Some info to players. There can be used some basic HTML tags.
