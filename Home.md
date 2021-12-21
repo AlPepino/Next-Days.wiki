@@ -43,7 +43,7 @@ Most important new added features:
 
 ***
 
-# NEXT-DAYS  NOT RELEASED YET
+# NEXT-DAYS  
 
 Contains all mods below at once. In case you do not want to all Next-Days features you can make your own selection by using mods below separately.
 
@@ -60,10 +60,10 @@ Learn more about this mod [here](https://github.com/AlPepino/Next-Days/wiki/ND-M
 
 ### [ND-Role-Playing](https://github.com/AlPepino/Next-Days/wiki/ND-Role-Playing)  NOT RELEASED YET
 
-###  [ND-Clans](https://github.com/AlPepino/Next-Days/wiki/ND-Clans) NOT RELEASED YET
+### [ND-Clans](https://github.com/AlPepino/Next-Days/wiki/ND-Clans) NOT RELEASED YET
 
-### ND-Creatures
-* makes creatures behavior more random
+### [ND-Creatures](https://github.com/AlPepino/Next-Days/wiki/ND-Creatures)
+
 
 ***
 
