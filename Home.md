@@ -49,8 +49,14 @@ Contains all mods below at once. In case you do not want to all Next-Days featur
 
 ## [ND-Missions](https://github.com/AlPepino/Next-Days/wiki/ND-Missions)
 
-This is "core" mod and it is allways required by the anothers. It consists of: 
+This is "core" mod and it is allways required by the anothers. It is a successor of my previous mod Radiation Zone and can be run standalone as well.  It is mainly focused on unique mission system which brings you oportunity to enhance gameplay experiences in any DayZ world. Fully supported so far are these maps: 
 
+* Chernarus
+* Livonia
+* Namalsk
+* Banov
+
+Learn more about this mod [here](https://github.com/AlPepino/Next-Days/wiki/ND-Missions).
 
 ### ND-Role-Playing
 * fatigue affected by your immunity level and environment too
