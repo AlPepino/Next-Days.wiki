@@ -1,0 +1,1 @@
+* makes creatures behavior more random
