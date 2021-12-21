@@ -43,7 +43,7 @@ Most important new added features:
 
 ***
 
-# NEXT-DAYS
+# NEXT-DAYS  NOT RELEASED YET
 
 Contains all mods below at once. In case you do not want to all Next-Days features you can make your own selection by using mods below separately.
 
