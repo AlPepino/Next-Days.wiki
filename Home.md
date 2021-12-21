@@ -58,7 +58,7 @@ This is "core" mod and it is allways required by the anothers. It is a successor
 
 Learn more about this mod [here](https://github.com/AlPepino/Next-Days/wiki/ND-Missions).
 
-### [ND-Role-Playing](https://github.com/AlPepino/Next-Days/wiki/ND-Missions)  NOT RELEASED YET
+### [ND-Role-Playing](https://github.com/AlPepino/Next-Days/wiki/ND-Role-Playing)  NOT RELEASED YET
 
 ### ND-Clans
 * creating own clan
