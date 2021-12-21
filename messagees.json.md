@@ -6,7 +6,7 @@ takes integer number. Possible values are:
 
 * 0 - common message (white)
 * 1 - common message (red)
-* 0 - personal message shown on connect/spawn event (green)
+* 2 - common message (green)
 
 ### Message
 
