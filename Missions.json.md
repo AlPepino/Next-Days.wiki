@@ -11,16 +11,38 @@ takes values 0/1, disable/enable. When is set 1 then mission is managed by anoth
 ### isPositionRelativeToMasterMission 
 takes values 0/1, disable/enable. When is set 1 then mission is spawned relative to master mission
 
-* eventOnStartSpawn- _string array where you declare slave missions which will be spawned when this mission starts_
-* eventOnStartDespawn- _string array where you declare slave missions which will be despawned when this mission starts_
-* postponeEventOnStart- _postpone events in seconds which is required in eventOnStartSpawn and eventOnStartDespawn_
+### eventOnStartSpawn
 
-* eventOnEnterSafeRadiusSpawn- _string array where you declare slave missions which will be spawned when someone enters mission safeRadius perimeter_
-* eventOnEnterSafeRadiusDespawn- _string array where you declare slave missions which will be despawned when someone enters mission safeRadius perimeter_
-* postponeEventOnEnterSafeRadius- _postpone events in seconds which is required in eventOnEnterSafeRadiusSpawnand eventOnEnterSafeRadiusDespawn_
+string array where you declare slave missions which will be spawned when this mission starts
 
-* eventOnEndSpawn - _string array where you declare slave missions which will be spawned when this mission ends_
-* eventOnEndDespawn - _string array where you declare slave missions which will be despawned when this mission ends_
+### eventOnStartDespawn
+
+string array where you declare slave missions which will be despawned when this mission starts
+
+### postponeEventOnStart
+
+postpone events in seconds which is required in eventOnStartSpawn and eventOnStartDespawn
+
+### eventOnEnterSafeRadiusSpawn
+
+string array where you declare slave missions which will be spawned when someone enters mission safeRadius perimeter
+
+### eventOnEnterSafeRadiusDespawn
+
+string array where you declare slave missions which will be despawned when someone enters mission safeRadius perimeter
+
+### postponeEventOnEnterSafeRadius
+
+postpone events in seconds which is required in eventOnEnterSafeRadiusSpawnand eventOnEnterSafeRadiusDespawn
+
+### eventOnEndSpawn
+
+string array where you declare slave missions which will be spawned when this mission ends
+
+### eventOnEndDespawn 
+
+string array where you declare slave missions which will be despawned when this mission ends
+
 * postponeEventOnEnd - _postpone events in seconds which is required in eventOnEndSpawn and eventOnEndDespawn_
 
 * forceCheckDespawnCondition- _takes values 0/1, disable/enable. When is set 1 then this mission can be despawned even if someone is still in safeRadius perimeter_
