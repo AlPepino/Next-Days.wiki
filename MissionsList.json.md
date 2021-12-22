@@ -14,4 +14,4 @@ reserved keyword. Possible values are:
 
 ### name
 
-file name of mission
+mission file name
