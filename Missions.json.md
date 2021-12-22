@@ -43,25 +43,45 @@ string array where you declare slave missions which will be spawned when this mi
 
 string array where you declare slave missions which will be despawned when this mission ends
 
-* postponeEventOnEnd - _postpone events in seconds which is required in eventOnEndSpawn and eventOnEndDespawn_
+### postponeEventOnEnd 
 
-* forceCheckDespawnCondition- _takes values 0/1, disable/enable. When is set 1 then this mission can be despawned even if someone is still in safeRadius perimeter_
+postpone events in seconds which is required in eventOnEndSpawn and eventOnEndDespawn
 
-* spawnInNightOnly - _takes values 0/1, disable/enable. When is set 1 then mission can be spawned only at night_
+### forceCheckDespawnCondition
 
-* conditionPlayers - _takes number from 0 to X. Where X means minimal players on server for spawning this mission_
+takes values 0/1, disable/enable. When is set 1 then this mission can be despawned even if someone is still in safeRadius perimeter. Very useful in scenarios.
 
-* missionRespawn - _takes number from 0 to X. Where X means time in seconds for next try to spawn mission_
+### spawnInNightOnly 
 
-* chance - _takes float value 0-1. 1 means 100% chance for spawning_
+takes values 0/1, disable/enable. When is set 1 then mission can be spawned only at night
 
-* timeRespawn - _takes number from 0 to X. Where X means time in seconds for restoring loot in mission containers. 0 means no loot restoring_
+### conditionPlayers 
 
-* timeOffset - _takes number from 0 to X. Where X means time in seconds for postpone first try to spawning mission_
+takes number from 0 to X. Where X means minimal players on server for spawning this mission
 
-* showInMap - _takes values 0/1, disable/enable. When is set 1 then mission can be marked on map_
+### missionRespawn 
 
-* showInMapWhenEnter - _takes values 0/1, disable/enable. When is set 1 then mission can be marked on map only if someone enters mission cleanRadius perimeter_
+takes number from 0 to X. Where X means time in seconds for next try to spawn mission
+
+### chance 
+
+takes float value 0-1. 1 means 100% chance for spawning
+
+### timeRespawn 
+
+takes number from 0 to X. Where X means time in seconds for restoring loot in mission containers. 0 means no loot restoring
+
+### timeOffset 
+
+takes number from 0 to X. Where X means time in seconds for postpone first try to spawning mission
+
+### showInMap 
+
+takes values 0/1, disable/enable. When is set 1 then mission can be marked on map
+
+### showInMapWhenEnter 
+
+takes values 0/1, disable/enable. When is set 1 then mission can be marked on map only if someone enters mission cleanRadius perimeter
 
 * mapTitle - _mission label on map_
 
