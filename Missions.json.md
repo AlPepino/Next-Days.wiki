@@ -83,45 +83,81 @@ takes values 0/1, disable/enable. When is set 1 then mission can be marked on ma
 
 takes values 0/1, disable/enable. When is set 1 then mission can be marked on map only if someone enters mission cleanRadius perimeter
 
-* mapTitle - _mission label on map_
+### mapTitle 
 
-* sendInfo - _takes values 0/1, disable/enable notification about starting and ending mission_
+mission label on map
 
-* textInfo - _message for players when mission starts/ends (this variable is kept for back compatibility)_
+### sendInfo 
 
-* startMessage - _message for players when mission starts_
+takes values 0/1, disable/enable notification about starting and ending mission
 
-* endMessage - _message for players when mission ends_
+### startMessage 
 
-* alertInfo - _takes values 0/1, disable/enable. When is set 1 then players get message when enter/leave mission safeRadius perimeter_
+message for players when mission starts
 
-* alertMessageIn - _message for players when enter safeRadius perimeter_
+### endMessage 
 
-* alertMessageOut - _message for players when leave safeRadius perimeter_
+message for players when mission ends
 
-* pagerInfo - _takes values 0/1, disable/enable. When is set 1 then players get message when enter/leave mission cleanRadius perimeter_
+### alertInfo 
 
-* pagerMessageIn - _message for players when enter cleanRadius perimeter_
+takes values 0/1, disable/enable. When is set 1 then players get message when enter/leave mission safeRadius perimeter
 
-* pagerMessageOut - _message for players when leave cleanRadius perimeter_
+### alertMessageIn 
 
-* nominal - _takes number from 0 to X. Where X means max count of spawned mission at once_
+message for players when enter safeRadius perimeter
 
-* lifeTime - _takes number from 0 to X. Where X means mission lifeTime in seconds. 0 means permanent mission_
+### alertMessageOut 
 
-* restock - _takes number from 0 to X. Where X means max count of this events during gameplay. 0 means no mission spawn_
+message for players when leave safeRadius perimeter
 
-* safeRadius - _takes number from 0 to X. Where X means mission radius in meters. This is a trigger for spawning dynamic AI_
+### pagerInfo 
 
-* cleanRadius - _takes number from 0 to X. Where X means mission radius in meters. It must be equal or higher to safeRadius. This is a trigger for managing player who enters/leaves mission. When is someone in this radius then countdown of mission lifeTime is stopped_
+takes values 0/1, disable/enable. When is set 1 then players get message when enter/leave mission cleanRadius perimeter
 
-* distanceRadius - _takes number from 0 to X. Where X means safe distance beetween missions. This mision cannot be spawned while is any active mission within this radius_
+### pagerMessageIn 
 
-* position - _takes float array `[[x,h,y,yaw],[x,h,y,yaw]]`. When mission is creating then is selected random element of this mission to place it_
+message for players when enter cleanRadius perimeter
 
-* positionOffset - _takes number from 0 to X. Where X means spawning offset from selected position in meters_
+### pagerMessageOut 
 
-* radiusOfRadiation - _takes number array where first element means min and second max range for generating radius of radiation zone in meters_
+message for players when leave cleanRadius perimeter
+
+### nominal 
+
+takes number from 0 to X. Where X means max count of spawned mission at once
+
+### lifeTime 
+
+takes number from 0 to X. Where X means mission lifeTime in seconds. 0 means permanent mission
+
+### restock 
+
+takes number from 0 to X. Where X means max count of this events during gameplay. 0 means no mission spawn
+
+### safeRadius 
+
+takes number from 0 to X. Where X means mission radius in meters. This is a trigger for spawning dynamic AI
+
+### cleanRadius 
+
+takes number from 0 to X. Where X means mission radius in meters. It must be equal or higher to safeRadius. This is a trigger for managing player who enters/leaves mission. When is someone in this radius then countdown of mission lifeTime is stopped
+
+### distanceRadius 
+
+takes number from 0 to X. Where X means safe distance beetween missions. This mision cannot be spawned while is any active mission within this radius
+
+### position 
+
+takes float array `[[x,h,y,yaw],[x,h,y,yaw]]`. When mission is creating then is selected random element of this mission to place it
+
+### positionOffset 
+
+takes number from 0 to X. Where X means spawning offset from selected position in meters
+
+### radiusOfRadiation 
+
+takes number array where first element means min and second max range for generating radius of radiation zone in meters
 
 * radiusOfRadiation - _takes float array where first element means min and second max range for generating strength of radiation zone in Sv_
 
