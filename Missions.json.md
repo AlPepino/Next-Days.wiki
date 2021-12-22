@@ -1,0 +1,162 @@
+This is a description of all mission variables:
+
+### active
+
+takes values 0/1, disable/enable mission
+
+### isManaged 
+
+takes values 0/1, disable/enable. When is set 1 then mission is managed by another mission
+
+### isPositionRelativeToMasterMission 
+takes values 0/1, disable/enable. When is set 1 then mission is spawned relative to master mission
+
+* eventOnStartSpawn- _string array where you declare slave missions which will be spawned when this mission starts_
+* eventOnStartDespawn- _string array where you declare slave missions which will be despawned when this mission starts_
+* postponeEventOnStart- _postpone events in seconds which is required in eventOnStartSpawn and eventOnStartDespawn_
+
+* eventOnEnterSafeRadiusSpawn- _string array where you declare slave missions which will be spawned when someone enters mission safeRadius perimeter_
+* eventOnEnterSafeRadiusDespawn- _string array where you declare slave missions which will be despawned when someone enters mission safeRadius perimeter_
+* postponeEventOnEnterSafeRadius- _postpone events in seconds which is required in eventOnEnterSafeRadiusSpawnand eventOnEnterSafeRadiusDespawn_
+
+* eventOnEndSpawn - _string array where you declare slave missions which will be spawned when this mission ends_
+* eventOnEndDespawn - _string array where you declare slave missions which will be despawned when this mission ends_
+* postponeEventOnEnd - _postpone events in seconds which is required in eventOnEndSpawn and eventOnEndDespawn_
+
+* forceCheckDespawnCondition- _takes values 0/1, disable/enable. When is set 1 then this mission can be despawned even if someone is still in safeRadius perimeter_
+
+* spawnInNightOnly - _takes values 0/1, disable/enable. When is set 1 then mission can be spawned only at night_
+
+* conditionPlayers - _takes number from 0 to X. Where X means minimal players on server for spawning this mission_
+
+* missionRespawn - _takes number from 0 to X. Where X means time in seconds for next try to spawn mission_
+
+* chance - _takes float value 0-1. 1 means 100% chance for spawning_
+
+* timeRespawn - _takes number from 0 to X. Where X means time in seconds for restoring loot in mission containers. 0 means no loot restoring_
+
+* timeOffset - _takes number from 0 to X. Where X means time in seconds for postpone first try to spawning mission_
+
+* showInMap - _takes values 0/1, disable/enable. When is set 1 then mission can be marked on map_
+
+* showInMapWhenEnter - _takes values 0/1, disable/enable. When is set 1 then mission can be marked on map only if someone enters mission cleanRadius perimeter_
+
+* mapTitle - _mission label on map_
+
+* sendInfo - _takes values 0/1, disable/enable notification about starting and ending mission_
+
+* textInfo - _message for players when mission starts/ends (this variable is kept for back compatibility)_
+
+* startMessage - _message for players when mission starts_
+
+* endMessage - _message for players when mission ends_
+
+* alertInfo - _takes values 0/1, disable/enable. When is set 1 then players get message when enter/leave mission safeRadius perimeter_
+
+* alertMessageIn - _message for players when enter safeRadius perimeter_
+
+* alertMessageOut - _message for players when leave safeRadius perimeter_
+
+* pagerInfo - _takes values 0/1, disable/enable. When is set 1 then players get message when enter/leave mission cleanRadius perimeter_
+
+* pagerMessageIn - _message for players when enter cleanRadius perimeter_
+
+* pagerMessageOut - _message for players when leave cleanRadius perimeter_
+
+* nominal - _takes number from 0 to X. Where X means max count of spawned mission at once_
+
+* lifeTime - _takes number from 0 to X. Where X means mission lifeTime in seconds. 0 means permanent mission_
+
+* restock - _takes number from 0 to X. Where X means max count of this events during gameplay. 0 means no mission spawn_
+
+* safeRadius - _takes number from 0 to X. Where X means mission radius in meters. This is a trigger for spawning dynamic AI_
+
+* cleanRadius - _takes number from 0 to X. Where X means mission radius in meters. It must be equal or higher to safeRadius. This is a trigger for managing player who enters/leaves mission. When is someone in this radius then countdown of mission lifeTime is stopped_
+
+* distanceRadius - _takes number from 0 to X. Where X means safe distance beetween missions. This mision cannot be spawned while is any active mission within this radius_
+
+* position - _takes float array `[[x,h,y,yaw],[x,h,y,yaw]]`. When mission is creating then is selected random element of this mission to place it_
+
+* positionOffset - _takes number from 0 to X. Where X means spawning offset from selected position in meters_
+
+* radiusOfRadiation - _takes number array where first element means min and second max range for generating radius of radiation zone in meters_
+
+* radiusOfRadiation - _takes float array where first element means min and second max range for generating strength of radiation zone in Sv_
+
+* enableSineFunction - _takes values 0/1, disable/enable alternative way for calculating radiation_
+
+* strengthOfRadiationOffset - _takes float values. This is a important variable when is enabled "enableSineFunction"_
+
+* enableDeactivation - _takes values 0/1, disable/enable option to disable radiation when someone close radioactive barrel in radiation mission_
+
+* visualEffect - _takes number from 0 to X. Where X means index of particle effect for spawned radioactive barrels_
+
+* loot - _takes object array where object has these variables:_
+* * className - _class name of container like "SeaChest"_
+* * makePersist - _takes values 0/1, disable/enable. When is set to 1 then item stays when mission is despawned_
+* * position - _relative item position (vector) for this mission_
+* * yaw - _takes float value_
+* * pitch - _takes float value_
+* * roll - _takes float value_
+* * positionOffset - _takes number from 0 to X. Where X means spawning offset from position in meters_
+* * chance - _takes float value 0-1. 1 means 100% chance for spawning_
+* * stashed - _takes values 0/1, disable/enable. When is set to 1 and item can be stashed then is stashed_
+* * locked - _takes values 0/1, disable/enable. When is set to 1 then item is locked_
+* * cargo - _takes object array where is defined loot for this container_
+
+* vehicles - _takes object array where object has these variables:_
+* * title - _label of vehicle set from Vehicles.json_
+* * chance - _takes float value 0-1. 1 means 100% chance for spawning_
+* * position - _relative vehicle position (vector) for this mission_
+* * yaw - _takes float value_
+* * pitch - _takes float value_
+* * roll - _takes float value_
+* * makePersist - _takes values 0/1, disable/enable. When is set to 1 then vehicle stays when mission is despawned even if none taken it_
+
+* structures - _takes object array where object has these variables:_
+* * className - _class name of object_
+* * makeFire - _takes values 0/1, disable/enable. When is set to 1 and there is a fireplace in spawned building then is set permanent fire_
+* * makePersist - _takes values 0/1, disable/enable. When is set to 1 then object stays when mission is despawned_
+* * position - _relative item position (vector) for this mission_
+* * yaw - _takes float value_
+* * pitch - _takes float value_
+* * roll - _takes float value_
+* * noPlaceOnSurface - _takes values 0/1, disable/enable. When is set to 1 then object is spawned on exact position_
+
+* spawnPlaceForVehicles - _takes object array where object has these variables (works for trader when buying):_
+* * position - _relative item position (vector) for this mission_
+* * yaw - _takes float value_
+* * pitch - _takes float value_
+* * roll - _takes float value_
+
+* traders - _takes object array where object has these variables (trader mission):_
+* * className - _class name of trader_
+* * chance - _takes float value 0-1. 1 means 100% chance for spawning_
+* * position - _relative NPC position (vector) for this mission_
+* * yaw - _takes float value_
+* * pitch - _takes float value_
+* * roll - _takes float value_
+* * IndestructibleDeadBody - _takes values 0/1, disable/enable. When is set to 1 then dead body cannot be despawned (doesn't work properly since AI stays locked on this character)_
+* * RequiredRole - _takes values 0,1,2,3. 0,3 - trader talks with both characters (bandit/hero). 1 - trader talks only with hero. 2 - trader talks only with bandit_
+* * StockID - _takes integer value of stock ID_
+* * PricelistID - _takes integer value of pricelist ID_
+* * PricelistHeroID - _takes integer value of pricelist ID. This variable override values in PricelistID_
+* * PricelistBanditID - _takes integer value of pricelist ID. This variable override values in PricelistID_
+* * SettingNPC - _takes integer value. 0 - available all options; 1 - just buying; 2 - just selling; 4 - add bank account. E.g.: buying/selling without bank account set value to 3 (1 + 2); buing with enabled bank account just set value 5 (1 + 4)_
+* * traderMenu - _takes integer array which declares avilable trader categories_
+* * traderAttachments - _takes string array which contains class names of NPC attachments_
+* * cargo - _takes object array where is defined loot for this NPC_
+
+* NPC - _takes object array where object has these variables:_
+* * className - _class name of trader_
+* * chance - _takes float value 0-1. 1 means 100% chance for spawning_
+* * position - _relative NPC position (vector) for this mission_
+* * yaw - _takes float value_
+* * pitch - _takes float value_
+* * roll - _takes float value_
+* * IndestructibleDeadBody - _takes values 0/1, false/true. When is set to 1 then dead body cannot be despawned (doesn't work properly since AI stays locked on this character)_
+* * IsAlive - _takes values 0/1, disable/enable. When is set to 1 then NPC is spawned alive_
+* * cargo - _takes object array where is defined loot for this NPC_
+
+* godmodTrader - _takes values 0/1, disable/enable (works for trader mission only). When is set 1 then trader is immortal_
+* godmodPlayers - _takes values 0/1, disable/enable (works for trader mission only). When is set 1 then player is immortal when enters trader zone_
