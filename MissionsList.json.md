@@ -4,12 +4,13 @@ Key file where declares your missions.
 
 reserved keyword. Possible values are:
 
-* `noradiation` or `static` alternatively
-* `noradiationMission` or `mission` alternatively
-* `radiation` 
-* `radiationMission` 
-* `carAccident` 
-* `trader` 
-* `fuelstation` 
+* `noradiation` or `static` alternatively - despawning trigger: mission lifetime
+* `noradiationMission` or `mission` alternatively - extra despawning trigger: all creatures are dead
+* `radiation` - despawning trigger: mission lifetime
+* `radiationMission` - extra despawning trigger: all creatures are dead
+* `carAccident` - extra despawning trigger: the car is retaken
+* `trader` - extra despawning trigger: all traders are dead
+* `fuelstation` - extra despawning trigger: the fuel reserves are drained
 
 ### name
+
