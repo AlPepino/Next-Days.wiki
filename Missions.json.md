@@ -255,6 +255,7 @@ takes object array where object has these variables:
 * IsDead - _takes values 0/1 (false/true)_
 * AvailableGoodsByTag- _takes string array, where string represents label of whole categories group_
 * CurrencyID - _takes integer value of currency ID, this varialbe is used just at first trader init_
+* EnabledInteractions - _takes integer value for init NPC interactions while creating its Stock_X.json_
 * StockID - _takes integer value of stock ID. This ID represents name of file created in folder Next-Days/Trader_
 * stance - _takes integer value for setting NPC stance_
 * attachments - _takes string array which contains class names of NPC attachments_
