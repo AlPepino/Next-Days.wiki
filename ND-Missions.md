@@ -111,4 +111,28 @@ Unfortunately  there is no back compatibility with Radiation Zone or Next Days e
 
 ## DEFAULT MISSIONS SET (CHERNARUS)
 
+Game economy is focused on:
 
+* CZK is a common currency in this world and is used for business transactions in Sobor and Petrovka
+* USD is rare currency is used for buying most valuables items like NVG, silencers, mines, grenades and top weapons as well (Black market and Prison trader)
+* You should have two option how to get the best gear. 1) Getting them from dangerous location 2) Buying them in Black market
+
+### Sobor/Petrovka traders
+
+### Black market
+
+### Prison - Prison trader
+
+### Helicrashes
+
+### Contaminated area Tissy
+
+### Train accident
+
+### Bank robbers
+
+### Abandoned camp
+
+### Refugee camp
+
+### Fuel station
