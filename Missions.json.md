@@ -247,27 +247,39 @@ takes object array where object has these variables (works for trader when buyin
 takes object array where object has these variables:
 
 * className - _class name of trader_
-* * chance - _takes float value 0-1. 1 means 100% chance for spawning_
-* * position - _relative NPC position (vector) for this mission_
-* * yaw - _takes float value_
-* * pitch - _takes float value_
-* * roll - _takes float value_
+* chance - _takes float value 0-1. 1 means 100% chance for spawning_
+* position - _relative NPC position (vector) against this mission_
+* yaw - _takes float value_
+* pitch - _takes float value_
+* roll - _takes float value_
+* IsDead - _takes values 0/1 (false/true)_
+* AvailableGoodsByTag- _takes string array, where string represents label of whole categories group_
+* CurrencyID - _takes integer value of currency ID, this varialbe is used just at first trader init_
+* StockID - _takes integer value of stock ID. This ID represents name of file created in folder Next-Days/Trader_
+* stance - _takes integer value for setting NPC stance_
+* attachments - _takes string array which contains class names of NPC attachments_
+* cargo - _takes object array where is defined loot for this NPC_
 
-* * StockID - _takes integer value of stock ID_
-* * PricelistID - _takes integer value of pricelist ID_
-* * traderAttachments - _takes string array which contains class names of NPC attachments_
-* * cargo - _takes object array where is defined loot for this NPC_
+###  NPCdynamic
 
-* NPC - _takes object array where object has these variables:_
-* * className - _class name of trader_
-* * chance - _takes float value 0-1. 1 means 100% chance for spawning_
-* * position - _relative NPC position (vector) for this mission_
-* * yaw - _takes float value_
-* * pitch - _takes float value_
-* * roll - _takes float value_
-* * IndestructibleDeadBody - _takes values 0/1, false/true. When is set to 1 then dead body cannot be despawned (doesn't work properly since AI stays locked on this character)_
-* * IsAlive - _takes values 0/1, disable/enable. When is set to 1 then NPC is spawned alive_
-* * cargo - _takes object array where is defined loot for this NPC_
+identical like in case "NPC". This variable is used to spawn NPC just in entering mission saferadius
 
-* godmodTrader - _takes values 0/1, disable/enable (works for trader mission only). When is set 1 then trader is immortal_
-* godmodPlayers - _takes values 0/1, disable/enable (works for trader mission only). When is set 1 then player is immortal when enters trader zone_
+### godmodTrader 
+
+takes values 0/1, disable/enable (works for trader mission only). When is set 1 then trader is immortal
+
+### godmodPlayers 
+
+takes values 0/1, disable/enable (works for trader mission only). When is set 1 then player is immortal when enters trader zone
+
+### contaminedAreas
+
+object is structured almost identical like vanilla one. These option are extra added:
+
+* positionOffset - _takes integer number which represents random spawning offset from the mission position in meters_
+* timeOffset - _takes integer number which represents time spawning offset in seconds_
+* chance - _takes float value 0-1. 1 means 100% chance for spawning_
+
+### contaminedAreasDynamic
+
+identical like in case "contaminedAreas". This variable is used to spawn contamined area just in entering mission saferadius.
