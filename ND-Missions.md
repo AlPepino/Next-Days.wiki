@@ -99,4 +99,16 @@ Unfortunately  there is no back compatibility with Radiation Zone or Next Days e
 1. Make sure to copy file "AlPepino_v2.bikey" to keys folder
 2. Copy "Next-Days" folder from addon to your server profile folder. It contains mission files for Chernarus (default missions set)
 3. Paste file content from Extras/AddToTypes.xml to your types.xml
-4. All remaining necessary files will be created at first server start
+4. Start the server and let it run for a while. All remaining necessary files will be created at this first server run. Close the server. Ignore any crashes generated in logs during this first run.
+5. That's all. If you are use default mission pack (just for Chernarus) I recommend you to set up the server according the hints below!
+
+## HINTS
+
+1. Disable these DayZ events in file `mpmissions/dayzOffline.chernarusplus/db/events.xml`:
+  * StaticContaminatedArea
+  * StaticHeliCrash
+2. Reduce spawning items like silencers, NVG in your types.xml
+
+## DEFAULT MISSIONS SET (CHERNARUS)
+
+
