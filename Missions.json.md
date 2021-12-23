@@ -155,60 +155,98 @@ takes float array `[[x,h,y,yaw],[x,h,y,yaw]]`. When mission is creating then is 
 
 takes number from 0 to X. Where X means spawning offset from selected position in meters
 
+
+### radiationDynamic
+
+takes integer number. Value > 0 means creating radiation zone when someone enter the mission saferadius zone. Value means postpone spawn radiation zone in seconds
+
+### radiationSpawnedByContaminedArea
+
+takes integer number 0/1 (disable/enable). 1 means spawning radiation zone when the contamined area is created
+
 ### radiusOfRadiation 
 
 takes number array where first element means min and second max range for generating radius of radiation zone in meters
 
-* radiusOfRadiation - _takes float array where first element means min and second max range for generating strength of radiation zone in Sv_
+### radiusOfRadiation 
 
-* enableSineFunction - _takes values 0/1, disable/enable alternative way for calculating radiation_
+takes float array where first element means min and second max range for generating strength of radiation zone in Sv
 
-* strengthOfRadiationOffset - _takes float values. This is a important variable when is enabled "enableSineFunction"_
+### heightOfRadiationArea
 
-* enableDeactivation - _takes values 0/1, disable/enable option to disable radiation when someone close radioactive barrel in radiation mission_
+takes integer value. When is value > 0 then this value defines half the height of the zone cylinder. Useful for undergroungd
 
-* visualEffect - _takes number from 0 to X. Where X means index of particle effect for spawned radioactive barrels_
+### enableSineFunction 
 
-* loot - _takes object array where object has these variables:_
-* * className - _class name of container like "SeaChest"_
-* * makePersist - _takes values 0/1, disable/enable. When is set to 1 then item stays when mission is despawned_
-* * position - _relative item position (vector) for this mission_
-* * yaw - _takes float value_
-* * pitch - _takes float value_
-* * roll - _takes float value_
-* * positionOffset - _takes number from 0 to X. Where X means spawning offset from position in meters_
-* * chance - _takes float value 0-1. 1 means 100% chance for spawning_
-* * stashed - _takes values 0/1, disable/enable. When is set to 1 and item can be stashed then is stashed_
-* * locked - _takes values 0/1, disable/enable. When is set to 1 then item is locked_
-* * cargo - _takes object array where is defined loot for this container_
+takes values 0/1, disable/enable alternative way for calculating radiation
 
-* vehicles - _takes object array where object has these variables:_
-* * title - _label of vehicle set from Vehicles.json_
-* * chance - _takes float value 0-1. 1 means 100% chance for spawning_
-* * position - _relative vehicle position (vector) for this mission_
-* * yaw - _takes float value_
-* * pitch - _takes float value_
-* * roll - _takes float value_
-* * makePersist - _takes values 0/1, disable/enable. When is set to 1 then vehicle stays when mission is despawned even if none taken it_
+### strengthOfRadiationOffset 
 
-* structures - _takes object array where object has these variables:_
-* * className - _class name of object_
-* * makeFire - _takes values 0/1, disable/enable. When is set to 1 and there is a fireplace in spawned building then is set permanent fire_
-* * makePersist - _takes values 0/1, disable/enable. When is set to 1 then object stays when mission is despawned_
-* * position - _relative item position (vector) for this mission_
-* * yaw - _takes float value_
-* * pitch - _takes float value_
-* * roll - _takes float value_
-* * noPlaceOnSurface - _takes values 0/1, disable/enable. When is set to 1 then object is spawned on exact position_
+takes float values. This is a important variable when is enabled `enableSineFunction`
 
-* spawnPlaceForVehicles - _takes object array where object has these variables (works for trader when buying):_
-* * position - _relative item position (vector) for this mission_
-* * yaw - _takes float value_
-* * pitch - _takes float value_
-* * roll - _takes float value_
+### enableDeactivation 
 
-* traders - _takes object array where object has these variables (trader mission):_
-* * className - _class name of trader_
+takes values 0/1, disable/enable option to disable radiation when someone close radioactive barrel in radiation mission
+
+### visualEffect 
+
+takes number from 0 to X. Where X means index of particle effect for spawned radioactive barrels
+
+### loot 
+
+takes object array where object has these variables
+
+* className - _class name of container like "SeaChest"
+* makePersist - _takes values 0/1, disable/enable. When is set to 1 then item stays when mission is despawned_
+* position - _relative item position (vector) for this mission_
+* yaw - _takes float value_
+* pitch - _takes float value_
+* roll - _takes float value_
+* positionOffset - _takes number from 0 to X. Where X means spawning offset from position in meters_
+* chance - _takes float value 0-1. 1 means 100% chance for spawning_
+* stashed - _takes values 0/1, disable/enable. When is set to 1 and item can be stashed then is stashed_
+* locked - _takes values 0/1, disable/enable. When is set to 1 then item is locked_
+* cargo - _takes object array where is defined loot for this container_
+
+### vehicles 
+
+takes object array where object has these variables:
+
+* title - _label of vehicle set from Vehicles.json_
+* chance - _takes float value 0-1. 1 means 100% chance for spawning_
+* position - _relative vehicle position (vector) for this mission_
+* yaw - _takes float value_
+* pitch - _takes float value_
+* roll - _takes float value_
+* makePersist - _takes values 0/1, disable/enable. When is set to 1 then vehicle stays when mission is despawned even if none taken it_
+
+### structures 
+
+takes object array where object has these variables:
+
+* className - _class name of object_
+* makeFire - _takes values 0/1, disable/enable. When is set to 1 and there is a fireplace in spawned building then is set permanent fire_
+* makePersist - _takes values 0/1, disable/enable. When is set to 1 then object stays when mission is despawned_
+* position - _relative item position (vector) for this mission_
+* yaw - _takes float value_
+* pitch - _takes float value_
+* roll - _takes float value_
+* noPlaceOnSurface - _takes values 0/1, disable/enable. When is set to 1 then object is spawned on exact position_
+
+### spawnPlaceForVehicles 
+
+takes object array where object has these variables (works for trader when buying):
+
+* position - _relative item position (vector) for this mission_
+* yaw - _takes float value_
+* pitch - _takes float value_
+* roll - _takes float value_
+
+###  NPC
+
+takes object array where object has these variables:
+
+* className - _class name of trader_
 * * chance - _takes float value 0-1. 1 means 100% chance for spawning_
 * * position - _relative NPC position (vector) for this mission_
 * * yaw - _takes float value_
