@@ -252,14 +252,9 @@ takes object array where object has these variables:
 * * yaw - _takes float value_
 * * pitch - _takes float value_
 * * roll - _takes float value_
-* * IndestructibleDeadBody - _takes values 0/1, disable/enable. When is set to 1 then dead body cannot be despawned (doesn't work properly since AI stays locked on this character)_
-* * RequiredRole - _takes values 0,1,2,3. 0,3 - trader talks with both characters (bandit/hero). 1 - trader talks only with hero. 2 - trader talks only with bandit_
+
 * * StockID - _takes integer value of stock ID_
 * * PricelistID - _takes integer value of pricelist ID_
-* * PricelistHeroID - _takes integer value of pricelist ID. This variable override values in PricelistID_
-* * PricelistBanditID - _takes integer value of pricelist ID. This variable override values in PricelistID_
-* * SettingNPC - _takes integer value. 0 - available all options; 1 - just buying; 2 - just selling; 4 - add bank account. E.g.: buying/selling without bank account set value to 3 (1 + 2); buing with enabled bank account just set value 5 (1 + 4)_
-* * traderMenu - _takes integer array which declares avilable trader categories_
 * * traderAttachments - _takes string array which contains class names of NPC attachments_
 * * cargo - _takes object array where is defined loot for this NPC_
 
