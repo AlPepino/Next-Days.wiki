@@ -116,27 +116,44 @@ Game economy is focused on:
 * CZK is a common currency in this world and is used for business transactions in Sobor and Petrovka
 * USD is rare currency is used for buying most valuables items like NVG, silencers, mines, grenades and top weapons as well (Black market and Prison trader)
 * You should have two option how to get the best gear. 1) Getting it from dangerous location 2) Buying it in Black market
+* gasoline is very rare
 
 ### Sobor/Petrovka traders
 
-There are available common goods here.
+There are available common goods here. (in CZK)
 
 ### Black market
 
-There are available common goods here. Just buing here except of animals bones.
+There are available rare goods here. Allowed buying only except of animals bones.(in USD)
 
 ### Prison - Prison trader
 
+Allowed selling only. (in USD)
+
 ### Helicrashes
+
+Mission was reworked! Loot: top weapons, ammo, mags, silencers, NVG, NBC suits, medics
 
 ### Contaminated area Tissy
 
+Mission was reworked! Loot: top weapons, ammo, mags, silencers, NVG, NBC suits, medics
+
 ### Train accident
+
+Mission was reworked! Loot: weapons, ammo, mags, vehicle
 
 ### Bank robbers
 
+Loot: money, picklock, vehicle
+
 ### Abandoned camp
+
+Loot: weapons, ammo, mags, money, medic, NBC suit
 
 ### Refugee camp
 
+Loot: weapons, ammo, mags, money, medic, NBC suit
+
 ### Fuel station
+
+New mission! Loot: gasoline, lockpick
