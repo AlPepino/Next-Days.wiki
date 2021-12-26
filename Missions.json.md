@@ -53,19 +53,23 @@ takes values 0/1, disable/enable. When is set 1 then this mission can be despawn
 
 ### spawnInNightOnly 
 
-takes values 0/1, disable/enable. When is set 1 then mission can be spawned only at night
+takes values 0/1, disable/enable. When is set 1 then mission can be spawned only at night (spawn conditions)
 
 ### conditionPlayers 
 
-takes number from 0 to X. Where X means minimal players on server for spawning this mission
+takes number from 0 to X. Where X means minimal players on server for spawning this mission (spawn conditions)
 
+### conditionMaxPlayers 
+
+takes number from 0 to X. Where X means maximum players on server for spawning this mission (spawn conditions)
+ 
 ### missionRespawn 
 
 takes number from 0 to X. Where X means time in seconds for next try to spawn mission
 
 ### chance 
 
-takes float value 0-1. 1 means 100% chance for spawning
+takes float value 0-1. 1 means 100% chance for spawning (spawn conditions)
 
 ### timeRespawn 
 
