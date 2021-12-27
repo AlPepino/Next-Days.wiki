@@ -78,6 +78,7 @@ Unfortunately  there is no back compatibility with Radiation Zone or Next Days e
 * * * Wells[A]
 * * * * [12345.json](https://github.com/AlPepino/Next-Days/wiki/12345.json) [A]
 * * Trader [A]
+* * * [CarConfigurator.json](https://github.com/AlPepino/Next-Days/wiki/CarConfigurator.json) [M]
 * * * [Categories_NOTSYNC.json](https://github.com/AlPepino/Next-Days/wiki/Categories_NOTSYNC.json) [A]
 * * * [Categories.json](https://github.com/AlPepino/Next-Days/wiki/Categories.json) [M]
 * * * [Items_NOTSYNC.json](https://github.com/AlPepino/Next-Days/wiki/Items_NOTSYNC.json) [A]
