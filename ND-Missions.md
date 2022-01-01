@@ -96,7 +96,7 @@ Unfortunately  there is no back compatibility with Radiation Zone or Next Days e
 
 ***
 
-# SERVER INSTALATION
+# SERVER INSTALLATION
 1. Make sure to copy file "AlPepino_v2.bikey" to keys folder
 2. Copy "Next-Days" folder from addon to your server profile folder. It contains mission files for Chernarus (default missions set)
 3. Paste file content from Extras/AddToTypes.xml to your types.xml
