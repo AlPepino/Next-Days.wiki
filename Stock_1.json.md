@@ -62,7 +62,7 @@ takes real number representing ratio for changing prices in case of bandit chara
 
 ### CentralStock
 
-takes integer representing ID of Central Stock, useful for sharing supplies is among traders. Valeu > 0 set enable this feature. Same ID should be set at others trader of course either. 
+takes integer representing ID of Central Stock, useful for sharing supplies is among traders. Value > 0 set enable this feature. Same ID should be set at others trader of course either. 
 
 ### Stock
 
