@@ -56,6 +56,7 @@ Unfortunately  there is no back compatibility with Radiation Zone or Next Days e
 * * * * [Example_ScenarioA2.json](https://github.com/AlPepino/Next-Days/wiki/Example_ScenarioA2.json) [M]
 * * * [MissionsList.json](https://github.com/AlPepino/Next-Days/wiki/MissionsList.json) [M]
 * * * [ProtectionBonuses.json](https://github.com/AlPepino/Next-Days/wiki/ProtectionBonuses.json) [A]
+* * * [NPCquests.json](https://github.com/AlPepino/Next-Days/wiki/NPCquests.json) [M]
 * * * [MissionsLootTable.json](https://github.com/AlPepino/Next-Days/wiki/MissionsLootTable.json) [M]
 * * * [Vehicles.json](https://github.com/AlPepino/Next-Days/wiki/Vehicles.json) [M]
 * * Notification [A]
