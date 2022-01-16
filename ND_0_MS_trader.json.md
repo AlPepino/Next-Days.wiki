@@ -1,3 +1,7 @@
+### QuestNominal
+
+takes any positive integer which represents  maximal quests run at same time (NPC quests)
+
 ### GiftToNewPlayer
 
 takes an array of three integers. First element represents ID currency. Second element represents ammount +/-. Third element represents maturity in days. So you are able to give new connected player some gift or debt, it is up to you. 
