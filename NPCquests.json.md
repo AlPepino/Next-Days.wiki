@@ -2,18 +2,66 @@ File contains declared NPC quests (object array).
 
 Object has these variables:
 
-### type
+### AssociatedTraders
 
-reserved keyword. Possible values are:
+integer array contains associated NPC ID (his stock ID) to this quest
 
-* `noradiation` or `static` alternatively - despawning trigger: mission lifetime
-* `noradiationMission` or `mission` alternatively - extra despawning trigger: all creatures are dead
-* `radiation` - despawning trigger: mission lifetime
-* `radiationMission` - extra despawning trigger: all creatures are dead
-* `carAccident` - extra despawning trigger: the car is retaken
-* `trader` - extra despawning trigger: all traders are dead
-* `fuelstation` - extra despawning trigger: the fuel reserves are drained
+### StartMessage
 
-### name
+message shown at the start of this event. There are some reserved keyword, which can be used in this title:
 
-mission file name
+* #item - will be replaced by display name of item declared in variable "WantedItem"
+* #pos - will be replaced by location label
+* #reward - will be replaced by reward description
+
+### EndMessage
+
+message shown at the end of this event
+
+### RepeatStartMessageEvery
+
+takes integer representing time between repeating start message ( in seconds)
+
+### MapTitle
+
+title shown in map. There is not allowed to use reserved keyword
+
+### Chance
+
+takes real number representing spawn chance. 1 means 100 % spawn
+
+### LifeTime
+
+takes integer representing mission life time ( in seconds). 0 means mission life time till the quest is compleated
+
+### CoolDown
+
+takes integer representing cool down ( in seconds). 0 means mission can be spawned somewhere else once again
+
+### HideWantedItems
+
+takes 0/1 (false/true). 1 means hiding  wanted items in trader menu (buy option) while running quest
+
+### WantedItem
+
+class name of wanted item 
+
+### WantedRequiredCount
+
+takes integer representing count of wanted item
+
+### RewardItem
+
+class name of rewarded item 
+
+### WantedRequiredCount
+
+takes integer representing count of rewarded item
+
+### RewardPrice
+
+takes real number representing price multiplicator 
+
+### RewardReputation
+
+takes integer representing reputation bonus for completing quest
