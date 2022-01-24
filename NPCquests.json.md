@@ -46,6 +46,10 @@ takes 0/1 (false/true). 1 means hiding  wanted items in trader menu (buy option)
 
 class name of wanted item 
 
+### WantedItemAllowedType
+
+allowed typename of wanted item, e.g.: WantedItem is "Truck_01_Covered_Blue", then you can set up WantedItemAllowedType to "Truck_01_Base" => all trucks are accepted
+
 ### WantedRequiredCount
 
 takes integer representing count of wanted item
