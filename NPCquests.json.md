@@ -30,6 +30,10 @@ title shown in map. There is not allowed to use reserved keyword
 
 takes real number representing spawn chance. 1 means 100 % spawn
 
+### Nominal
+
+takes integer representing max count of this event. E.g. 1 means just one quest of this type throughout the server runtime
+
 ### LifeTime
 
 takes integer representing mission life time ( in seconds). 0 means mission life time till the quest is compleated
