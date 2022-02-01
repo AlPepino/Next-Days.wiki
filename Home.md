@@ -58,11 +58,11 @@ This is "core" mod and it is allways required by the anothers. It is a successor
 
 Learn more about this mod [here](https://github.com/AlPepino/Next-Days/wiki/ND-Missions).
 
-### [ND-Role-Playing](https://github.com/AlPepino/Next-Days/wiki/ND-Role-Playing)  NOT RELEASED YET
+### [ND-Role-Playing](https://github.com/AlPepino/Next-Days/wiki/ND-Role-Playing) 
 
-### [ND-Clans](https://github.com/AlPepino/Next-Days/wiki/ND-Clans) NOT RELEASED YET
+### [ND-Clans](https://github.com/AlPepino/Next-Days/wiki/ND-Clans) 
 
-### [ND-Creatures](https://github.com/AlPepino/Next-Days/wiki/ND-Creatures) NOT RELEASED YET
+### [ND-Creatures](https://github.com/AlPepino/Next-Days/wiki/ND-Creatures) 
 
 
 ***
