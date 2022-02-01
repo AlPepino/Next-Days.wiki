@@ -99,7 +99,9 @@ Unfortunately  there is no back compatibility with Radiation Zone or Next Days e
 
 # SERVER INSTALLATION
 1. Make sure to copy file "AlPepino_v2.bikey" to keys folder
-2. Copy "Next-Days" folder from addon to your server profile folder. It contains mission files for Chernarus (default missions set)
+2. Copy "Next-Days" folder from addon to your server profile folder. There are 2 missions pack available so far. One for Chernarus map and second for Namalsk map. 
+   1. Chernarus map: copy contents from ServerFiles/Chernarus to your server profile folder
+   1. Namalsk map: copy contents from ServerFiles/Namalsk to your server profile folder
 3. Paste file content from Extras/AddToTypes.xml to your types.xml
 4. Start the server and let it run for a while. All remaining necessary files will be created at this first server run. Close the server. Ignore any crashes generated in logs during this first run.
 5. That's all. If you are use default mission pack (just for Chernarus) I recommend you to set up the server according these hints below!
