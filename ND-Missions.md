@@ -104,16 +104,17 @@ Unfortunately  there is no back compatibility with Radiation Zone or Next Days e
    1. Namalsk map: copy contents from ServerFiles/Namalsk to your server profile folder
 3. Paste file content from Extras/AddToTypes.xml to your types.xml
 4. Start the server and let it run for a while. All remaining necessary files will be created at this first server run. Close the server. Ignore any crashes generated in logs during this first run.
-5. That's all. If you are use default mission pack (just for Chernarus) I recommend you to set up the server according these hints below!
+5. That's all.  I also recommend you to set up the server according these hints below!
 
 ## HINTS
 
-1. Disable these DayZ events in file `mpmissions/dayzOffline.chernarusplus/db/events.xml`:
+1. Disable these DayZ events in file `../db/events.xml`:
   * StaticContaminatedArea
-  * StaticHeliCrash
+  * StaticHeliCrash (Chernarus map)
+  * StaticMedDrop (Namalsk map)
 2. Reduce spawning items like silencers, NVG in your types.xml
 
-## DEFAULT MISSIONS SET (CHERNARUS)
+## DEFAULT MISSIONS SET FOR CHERNARUS
 
 Game economy is focused on:
 
