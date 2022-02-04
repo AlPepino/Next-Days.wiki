@@ -20,8 +20,9 @@ Final number must be sum of these numbers:
 * 1 - buing
 * 2 - selling
 * 4 - buing/selling through bank account 
-* 8 - medical examinations
-* 16 - spreading rumours
+* 8 - medical examinations (works through ND-Role-Playing)
+* 16 - spreading rumours (works through ND-Role-Playing)
+* 32 - transaction can be made by bank account only. Useful for plot pole (works through ND-Clans)
 
 ### CurrencyID
 
