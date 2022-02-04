@@ -8,7 +8,7 @@ takes values 0/1, disable/enable. 1 means allowing opening doors by zombies when
 
 ### ZombiesMonster
 
-array of class names of zombie monsters. This is the way how to set up unique behaviors for special zombie specie. The regular one are these classes: 
+array of class names of zombie monsters. This is the way how to set up unique behaviors for special zombie species. The regular one are these classes: 
 
 * Civil
 * * regular
