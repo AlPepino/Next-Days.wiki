@@ -4,7 +4,7 @@ takes values 0/1, disable/enable this plugin
 
 ### ZombiesCanOpenUnlockedDoor
 
-takes values 0/1, disable/enable. 1 means allowing opening doors by zombies when they chasing you. It works for unlocked doors only.
+takes values 0/1, disable/enable. 1 means allowing opening doors by zombies when they are chasing you. It works for unlocked doors only.
 
 ### ZombiesMonster
 
