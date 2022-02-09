@@ -1,14 +1,10 @@
 ### MedicalTestReport
 
-takes values 0/1, disable/enable fuel station management
+takes values 0/1, disable/enable medical report when using blood test kit
 
 ### FeverActive
 
 takes values 0/1, disable/enable fever 
-
-### ZombieArmsFractureChance
-
-takes values 0/1, disable/enable fuel station management
 
 ### WoundInfectionChance
 
