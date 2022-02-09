@@ -37,7 +37,6 @@
 * * [ND_1_RP_Perks_Reputation_HoF.json](https://github.com/AlPepino/Next-Days/wiki/ND_1_RP_Perks_Reputation_HoF.json) [A]
 * * [ND_1_RP_Perks_Stamina.json](https://github.com/AlPepino/Next-Days/wiki/ND_1_RP_Perks_Stamina.json) [A]
 * * [ND_1_RP_Perks_ToxicResistance.json](https://github.com/AlPepino/Next-Days/wiki/ND_1_RP_Perks_ToxicResistance.json) [A]
-* * [ND_1_RP_Diseases.json](https://github.com/AlPepino/Next-Days/wiki/ND_1_RP_Diseases.json) [A]
 
 ***
 
