@@ -6,6 +6,10 @@ takes values 0/1, disable/enable requirement to having working walkie-talkie to 
 
 takes values 0/1, disable/enable. It gives new purpose to large walkie-talkie. 1 means uncovering all mission on map when you possess it (the one that can be shown on map of course)
 
+### RequiredTunedFrequency
+
+takes float number representing required frequency to pop up mission messages
+
 ### ShowPlayersOnMap
 
 takes values 0/1, disable/enable marking your position into map.
