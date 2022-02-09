@@ -27,3 +27,7 @@
 * * [ND_2_Clans.json](https://github.com/AlPepino/Next-Days/wiki/ND_2_Clans.json) [A]
 * * [ND_2_Locking.json](https://github.com/AlPepino/Next-Days/wiki/ND_2_Locking.json) [A]
 * * [ND_2_Spawn.json](https://github.com/AlPepino/Next-Days/wiki/ND_2_Spawn.json) [A]
+
+# SERVER INSTALLATION
+
+1. Paste file content from Extras/AddToTypes.xml to your types.xml
