@@ -16,4 +16,4 @@ takes values 0/1, disable/enable fuel station management
 
 ### ImmunityInfluenza
 
-takes number representing immunity to influensa
+takes number representing immunity to influenza
