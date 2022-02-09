@@ -45,3 +45,14 @@ takes values 0/1, disable/enable closed eyes while sleeping
 ### EpinephrineEnergyBoost
 
 takes float number representing energy boost when you took epinephrine
+
+### SleepingBag
+
+takes string array where is declared class name of item counting as sleeping bag. When you sleep close to this item you get shelter benefit
+
+### FoodBonuses
+
+takes object array where is declared food bonuses when you ate it. Object has these variables:
+
+* Item: class name of item
+* Energy: takes float number representing energy boost per quantity unit
