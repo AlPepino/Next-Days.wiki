@@ -72,3 +72,7 @@ Learn more about this mod [here](https://github.com/AlPepino/Next-Days/wiki/ND-M
 ***
 
 # HINTS
+
+***
+
+# F.A.Q.
