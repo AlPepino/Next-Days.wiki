@@ -64,7 +64,7 @@ takes object array where is declared food bonuses when you ate it. Object has th
 
 takes object array where is declared liquid bonuses when you drunk it. Object has these variables:
 
-* LiquidID: representing ID type of liquid
+* LiquidID: representing ID type of liquid. Some basic liquid types ID are mentioned [here](https://github.com/AlPepino/Next-Days/wiki/ND_0_MS_trader.json#liquidpricelist)
 * Energy: takes float number representing energy boost per quantity unit
 * Alcohol: takes float number representing alcohol boost per quantity unit
 * Radiation: takes float number representing radiation boost per quantity unit
