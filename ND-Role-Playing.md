@@ -42,4 +42,4 @@
 ***
 
 # SERVER INSTALLATION
-3. Paste file content from Extras/AddToTypes.xml to your types.xml
+1. Paste file content from Extras/AddToTypes.xml to your types.xml
