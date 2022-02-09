@@ -67,12 +67,4 @@ Learn more about this mod [here](https://github.com/AlPepino/Next-Days/wiki/ND-M
 
 ***
 
-# COMPATIBILITY 
-
-***
-
-# HINTS
-
-***
-
 # F.A.Q.
