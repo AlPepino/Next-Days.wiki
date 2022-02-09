@@ -29,12 +29,11 @@ takes object having these variables:
 * SaveDNA: medical fee for saving DNA
 * RecoverDNA: medical fee for recovering DNA
 
-### LiquidBonuses
+### Rumours
 
-takes object array where is declared liquid bonuses when you drunk it. Object has these variables:
+takes object having these variables:
 
-* LiquidID: representing ID type of liquid. Some basic liquid types ID are mentioned [here](https://github.com/AlPepino/Next-Days/wiki/ND_0_MS_trader.json#liquidpricelist)
-* Energy: takes float number representing energy boost per quantity unit
-* Alcohol: takes float number representing alcohol boost per quantity unit
-* Radiation: takes float number representing radiation boost per quantity unit
-* Toxicity: takes float number representing toxicity boost per quantity unit
+* NegativeGossipCost: it represents price of negative gossip
+* PositiveGossipCost: it represents price of positive gossip
+* NegativeGossipGain: it represents gained EXP in case of negative gossip
+* PositiveGossipGain: it represents gained EXP in case of positive gossip
