@@ -38,3 +38,8 @@
 * * [ND_1_RP_Perks_Stamina.json](https://github.com/AlPepino/Next-Days/wiki/ND_1_RP_Perks_Stamina.json) [A]
 * * [ND_1_RP_Perks_ToxicResistance.json](https://github.com/AlPepino/Next-Days/wiki/ND_1_RP_Perks_ToxicResistance.json) [A]
 * * [ND_1_RP_Diseases.json](https://github.com/AlPepino/Next-Days/wiki/ND_1_RP_Diseases.json) [A]
+
+***
+
+# SERVER INSTALLATION
+3. Paste file content from Extras/AddToTypes.xml to your types.xml
