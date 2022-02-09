@@ -8,15 +8,15 @@ takes number representing required level to enable action "skinning". O means di
 
 ### LevelMdf
 
-float array representing perk behavior for every perk level. 1 means vanilla setting.
+float array representing perk behavior for every perk level. 1 means vanilla setting. 
 
 ### DamageLevelMdf
 
-float array representing perk behavior for every perk level. Float number represent damage bonus against animals
+float array representing perk behavior for every perk level. Float number represent damage bonus against animals. Count of elements must be equel to LevelMdf count!!!
 
 ### RequiredExp
 
-float array representing required EXP for every perk level
+float array representing required EXP for every perk level. Count of elements must be equel to LevelMdf count!!!
 
 ### SkinAnimal
 
