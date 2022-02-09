@@ -56,3 +56,16 @@ takes object array where is declared food bonuses when you ate it. Object has th
 
 * Item: class name of item
 * Energy: takes float number representing energy boost per quantity unit
+* Alcohol: takes float number representing alcohol boost per quantity unit
+* Radiation: takes float number representing radiation boost per quantity unit
+* Toxicity: takes float number representing toxicity boost per quantity unit
+
+### LiquidBonuses
+
+takes object array where is declared liquid bonuses when you drunk it. Object has these variables:
+
+* LiquidID: representing ID type of liquid
+* Energy: takes float number representing energy boost per quantity unit
+* Alcohol: takes float number representing alcohol boost per quantity unit
+* Radiation: takes float number representing radiation boost per quantity unit
+* Toxicity: takes float number representing toxicity boost per quantity unit
