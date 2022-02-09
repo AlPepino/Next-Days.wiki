@@ -1,0 +1,47 @@
+### FatigueBasal
+
+takes float number representing energy loss per 1 second while being idle (max energy is 100)
+
+### FatigueWalk
+
+takes float number representing energy loss per 1 second while walking (max energy is 100)
+
+### FatigueJog
+
+takes float number representing energy loss per 1 second while jogging (max energy is 100)
+
+### FatigueSprint
+
+takes float number representing energy loss per 1 second while sprinting (max energy is 100)
+
+### FatigueRadiationMultiplier
+
+takes float number representing energy loss multiplier while staying in radiation 
+
+### FatigueRadiationSickMultiplier
+
+takes float number representing energy loss multiplier while being sick
+
+### FatigueHeatMultiplier
+
+takes float number representing energy loss multiplier while being hypothermic
+
+### Resting
+
+takes float number representing energy boost per 1 second while sleeping
+
+### RestingPenaltyHeat
+
+takes float number representing energy boost multiplier while being hypothermic
+
+### RestingPenaltyShelter
+
+takes float number representing energy boost multiplier while not being in shelter
+
+### ClosedEyesWhileSleeping
+
+takes values 0/1, disable/enable closed eyes while sleeping
+
+### EpinephrineEnergyBoost
+
+takes float number representing energy boost when you took epinephrine
