@@ -20,4 +20,8 @@ float array representing required EXP for every perk level. Count of elements mu
 
 ### KillPlayerBonus
 
-takes float number representing EXP multiplier. 
+takes float number representing EXP multiplier of dead player. This is bonus(penalty) for killing experienced player
+
+### Sell
+
+takes float array with 2 elements. Value represents EXP multiplier which is used for sold item price. Gained EXP = multiplier * price. First element represents hero's multiplier, second bandit's one.
