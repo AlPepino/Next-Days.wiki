@@ -20,7 +20,7 @@ Main project changes bringing more compatibilities:
 * changed the way of saving stats in game 
 * made own sync methods between server/client
 
-**IF YOU LIKE IT YOU CAN APPRECIATE IT BY ANY [DONATE](https://paypal.me/AlPepino?locale.x=cs_CZ) , THANKS.**
+**IF YOU LIKE IT OR WANNA SUPPORT FURTHER DEVELOPMENTS - [DONATE](https://paypal.me/AlPepino?locale.x=cs_CZ) , THANKS.**
 
 [![DONATE](https://i.imgur.com/jRadwdM.png)](https://paypal.me/AlPepino?locale.x=cs_CZ) 
 
