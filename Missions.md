@@ -170,11 +170,11 @@ takes integer number 0/1 (disable/enable). 1 means spawning radiation zone when 
 
 ### radiusOfRadiation 
 
-takes number array where first element means min and second max range for generating radius of radiation zone in meters
+takes number array where first element means min and second max range of generated radiation area radius in meters (random value is chosen)
 
-### radiusOfRadiation 
+### strengthOfRadiation
 
-takes float array where first element means min and second max range for generating strength of radiation zone in Sv
+takes float array where first element means min and second max range of generated radiation strength in Sv (random value is chosen)
 
 ### heightOfRadiationArea
 
