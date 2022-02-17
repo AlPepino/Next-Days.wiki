@@ -50,6 +50,3 @@ Learn more about this mod [here](https://github.com/AlPepino/Next-Days/wiki/ND-M
 ### [ND-Creatures](https://github.com/AlPepino/Next-Days/wiki/ND-Creatures) 
 
 
-***
-
-# F.A.Q.
