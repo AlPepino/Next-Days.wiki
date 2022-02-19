@@ -9,8 +9,9 @@
   * option to buy vanilla DayZ building inside of your plot pole radius
   * option to show up your base in map (not done yet)
   * option to spawn in your bed 
-* respawning management (not done yet)
-  * option to buy equipments on spawn event
+* respawning management 
+  * option to set up custom spawn equipments according to player's reputation
+  * option to buy equipments on spawn event (not done yet)
   * option to select your spawn location including your base
   * option to send message to player after respaw
 
