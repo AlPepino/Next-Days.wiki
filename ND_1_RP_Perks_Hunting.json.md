@@ -14,6 +14,10 @@ takes number representing required level to get pelt after skinning. O means dis
 
 takes 0/1 values. 1 means enable this feature, i.e. pelts health is multiplied by current hunting level / max huntint level
 
+### PeltIsNotRepairable
+
+takes 0/1 values. 1 means non repairable pelts
+
 ### LevelMdf
 
 float array representing perk behavior for every perk level. 1 means vanilla setting. 
