@@ -4,6 +4,22 @@ There are 2 main objects in this file: NewbornSpawn and PlayerSpawn. NewbornSpaw
 
 ## NewbornSpawn 
 
+### Water
+
+Any numbers higher than 0 set up player's hydration
+
+### Energy
+
+Any numbers higher than 0 set up player's energy
+
+### Messages
+
+takes string array declaring messages shown to player after reborn
+
+### Equipments
+
+takes object array where is defined loot for this container
+
 ## PlayerSpawn
 
 
