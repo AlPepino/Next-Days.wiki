@@ -27,6 +27,7 @@
 * * [ND_2_Clans.json](https://github.com/AlPepino/Next-Days/wiki/ND_2_Clans.json) [A]
 * * [ND_2_Locking.json](https://github.com/AlPepino/Next-Days/wiki/ND_2_Locking.json) [A]
 * * [ND_2_Spawn.json](https://github.com/AlPepino/Next-Days/wiki/ND_2_Spawn.json) [A]
+* * [ND_2_Spawn_Equipments.json](https://github.com/AlPepino/Next-Days/wiki/ND_2_Spawn_Equipments.json) [A]
 
 # SERVER INSTALLATION
 
