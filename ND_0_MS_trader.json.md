@@ -6,6 +6,14 @@ takes any positive integer which represents  maximal quests run at same time (NP
 
 takes an array of three integers. First element represents ID currency. Second element represents ammount +/-. Third element represents maturity in days. So you are able to give new connected player some gift or debt, it is up to you. 
 
+### NPC_Menu_blur
+
+takes real number from 0 to 1. 0 means disable blur effects when you are in menu
+
+### ATM_Menu_blur
+
+takes real number from 0 to 1. 0 means disable blur effects when you are in ATM menu
+
 ### TraderRestockingPerTime
 
 takes any positive integer which represents time period in seconds for restocking goods and traders money.
