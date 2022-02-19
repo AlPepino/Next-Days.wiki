@@ -1,6 +1,10 @@
 This file contains custom equipments for players. This feature must be allowed in this file first [ND_2_Spawn.json](https://github.com/AlPepino/Next-Days/wiki/ND_2_Spawn.json)
 
-There are 2 main objects in this file: NewbornSpawn and PlayerSpawn. NewbornSpawn determined start equipments for the new players on your server.
+There are 2 main objects in this file: NewbornSpawn and PlayerSpawn. NewbornSpawn determines start equipments for the new players on your server. And PlayerSpawn determines equipments for regular players according to their reputation level.
+
+## NewbornSpawn 
+
+## PlayerSpawn
 
 
 ### EnableEnhancedSpawnSettings
