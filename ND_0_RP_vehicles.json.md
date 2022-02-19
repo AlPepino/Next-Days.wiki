@@ -6,6 +6,14 @@ takes values 0/1, disable/enable requirement of key in hand while starting vehic
 
 takes values 0/1, disable/enable option to lockpicking locked vehicle by lockpick.
 
+### DisableLocpickingInTradeZone
+
+takes values 0/1, disable/enable option to lockpicking locked vehicle by lockpick in TradeZone.
+
+### DisableKeyDuplicationInTradeZone
+
+takes values 0/1, disable/enable action "key duplication" while staying in TradeZone.
+
 ### IndestructibleLockedVehicle
 
 takes values 0/1, disable/enable indestructible locked vehicle. 
