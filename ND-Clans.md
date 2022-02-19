@@ -12,7 +12,7 @@
 * respawning management 
   * option to set up custom spawn equipments according to player's reputation
   * option to buy equipments on spawn event (not done yet)
-  * option to select your spawn location including your base
+  * option to select your spawn location including your base (not done yet)
   * option to send message to player after respaw
 
 # MOD STRUCTURE
