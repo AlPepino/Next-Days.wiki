@@ -18,7 +18,12 @@ takes string array declaring messages shown to player after reborn
 
 ### Equipments
 
-takes object array where is defined loot for this container
+takes object array where is defined loot for this container.
+
+Object has these variables:
+
+* title - label of loot set declared in this file [MissionsLootTable.json](https://github.com/AlPepino/Next-Days/wiki/MissionsLootTable.json)
+* chance - takes real number from 0 to 1. 1 means 100 % chance to create this item
 
 ## PlayerSpawn
 
