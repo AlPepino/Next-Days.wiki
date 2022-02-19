@@ -6,6 +6,14 @@ takes float array with 2 elements. First element representing minimal level to e
 
 takes number representing required level to enable action "skinning". O means disabled feature
 
+### RequiredLevelToGetPelt
+
+takes number representing required level to get pelt after skinning. O means disabled feature
+
+### AffectPeltQualityByLevel
+
+takes 0/1 values. 1 means enable this feature, i.e. pelts health is multiplied by current hunting level / max huntint level
+
 ### LevelMdf
 
 float array representing perk behavior for every perk level. 1 means vanilla setting. 
