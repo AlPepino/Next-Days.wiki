@@ -27,7 +27,10 @@ Object has these variables:
 
 ## PlayerSpawn
 
-takes object array where is defined start equipments for regular players according to their reputation level.
+takes object array where is defined start equipments for regular players according to their reputation level. You can set up it for every reputation level. Or you can set up like this e.g.: 
+*  RequiredReputationLevel: 0 - this tier must be set up always
+*  RequiredReputationLevel: 5 - players up to 5 level get declared equipments in 0, players with level 5 and higher get equipments declared in this element.
+*  RequiredReputationLevel: 10 - players up to 10 level get declared equipments in 5, players with level 10 and higher get equipments declared in this element.
 
 Object has these variables:
 
