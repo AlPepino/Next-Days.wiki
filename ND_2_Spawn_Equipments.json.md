@@ -27,20 +27,39 @@ Object has these variables:
 
 ## PlayerSpawn
 
+takes object array where is defined start equipments for regular players according to their reputation level.
 
-### EnableEnhancedSpawnSettings
+Object has these variables:
 
-takes values 0/1, disable/enable feature. 1 means custom equipments for players according to their reputation. Equipments is declared through the file [ND_2_Spawn_Equipments.json](https://github.com/AlPepino/Next-Days/wiki/ND_2_Spawn_Equipments.json)
+### RequiredcharacterRole
 
+takes these values:
 
-### EnableEnhancedSpawnSettings
+* 0 - valid set for hero and bandit character
+* 1 - valid set for hero character
+* 2 - valid set for hero bandit
 
-takes values 0/1, disable/enable feature. 1 means custom equipments for players according to their reputation
+### RequiredReputationLevel
 
-### EnableSpawnInBase
+takes positive integer from 0 to 19. This number represents required reputation level. 
 
-takes values 0/1, disable/enable feature
+### Water
 
-### SpawnInBaseCoolDown
+Any numbers higher than 0 set up player's hydration
 
-takes integer number representing cool down time after spawning in base
+### Energy
+
+Any numbers higher than 0 set up player's energy
+
+### Messages
+
+takes string array declaring messages shown to player after reborn
+
+### Equipments
+
+takes object array where is defined loot for this container.
+
+Object has these variables:
+
+* title - label of loot set declared in this file [MissionsLootTable.json](https://github.com/AlPepino/Next-Days/wiki/MissionsLootTable.json)
+* chance - takes real number from 0 to 1. 1 means 100 % chance to create this item
