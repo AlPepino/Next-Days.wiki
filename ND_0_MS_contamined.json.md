@@ -64,7 +64,7 @@ takes any positive integer which represents minimal radiation strength to contam
 
 ### EnableFoodDecontamination
 
-takes values 0/1, disable/enable contamination food. Beware of that food cannot be decontaminated.
+takes values 0/1, disable/enable food decontamination.
 
 ### RadiationLimitDegradingAttachments
 
