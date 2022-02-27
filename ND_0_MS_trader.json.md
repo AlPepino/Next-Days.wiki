@@ -14,6 +14,10 @@ takes real number from 0 to 1. 0 means disable blur effects when you are in menu
 
 takes real number from 0 to 1. 0 means disable blur effects when you are in ATM menu
 
+### ATM_NotRequiresPaymentCard
+
+takes values 0/1, disable/enable requiring payment card to access ATM
+
 ### TraderRestockingPerTime
 
 takes any positive integer which represents time period in seconds for restocking goods and traders money.
