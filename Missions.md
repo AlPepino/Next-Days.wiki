@@ -201,6 +201,7 @@ takes number from 0 to X. Where X means index of particle effect for spawned rad
 takes object array where object has these variables
 
 * className - _class name of container like "SeaChest"
+* spawnQuestItem- _takes values 0/1, disable/enable spawning "WantedItem" declared in NPC quest"
 * makePersist - _takes values 0/1, disable/enable. When is set to 1 then item stays when mission is despawned_
 * position - _relative item position (vector) for this mission_
 * yaw - _takes float value_
