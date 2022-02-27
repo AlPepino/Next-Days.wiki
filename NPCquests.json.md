@@ -6,6 +6,16 @@ Object has these variables:
 
 integer array contains associated NPC ID (his stock ID) to this quest
 
+### AssociatedMission
+
+takes mission name which is spawned while quest starting. Mission is also despawned when the quest is completed. You can also force spawn "WantedItem" in mission loot container by enabling "spawnQuestItem" in  [loot](https://github.com/AlPepino/Next-Days/wiki/Missions#loot) element
+
+Important hints:
+
+1. That mission must be set up as a slave mission (_"isManaged":1,_)
+1. Mission "nominal" must be equal to count of items in array "AssociatedTraders". 
+E.g.:   "AssociatedTraders":[1,2], (quest) == "nominal": 2, (mission template)
+
 ### StartMessage
 
 message shown at the start of this event. There are some reserved keyword, which can be used in this title:
