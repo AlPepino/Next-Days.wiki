@@ -95,39 +95,38 @@ object array where object has these variables:
 * TimeOwnersON: required time to destroy part when owner is on
 * TimeOwnersOFF: required time to destroy part when owner is off
 
-### TimeToBreakageLockTier1
+### Raid_Picklock_Tier1
 
-object array where object has these variables:
+object array where object has these variables: first element means time of interaction in seconds. Second one chance (float number from 0 to 1) to break lock in case owner's presence. Third one chance to break lock in case owner's absence. Fourth one means relative damage of lockpick.
 
-* TimeOwnersON: required time to destroy house lock when owner is on
-* TimeOwnersOFF: required time to destroy house lock when owner is off
+### Raid_Picklock_Tier2
 
-### TimeToBreakageLockTier2
-
-object array where object has these variables:
-
-* TimeOwnersON: required time to destroy house lock when owner is on
-* TimeOwnersOFF: required time to destroy house lock when owner is off
+same as above but for enhanced lock
 
 ### IsPossibleToBreakLockTier2
 
 takes values 0/1, disable/enable 
 
-### RaidToolsTier1
+### Raid_TNT_OwnerIsON_Building_Door_Tier1
 
-object array where object has these variables:
+takes value in range from 0 to 1 (non-enhanced doors, owner is ON server). E.g.: 1 = 1 TNT, 0.5 = 2 TNT, 0.25 = 4 TNT etc.
 
-* Item: class name of raid tool to break in house door
-* DamagePerHitWhenOwnerIsON: required time to destroy house house lock when owner is on
-* DamagePerHitWhenOwnerIsOFF: required time to destroy house house lock when owner is off
+### Raid_TNT_OwnerIsON_Building_Door_Tier2
 
-### RaidToolsTier2
+takes value in range from 0 to 1 (enhanced doors, owner is ON server)
 
-object array where object has these variables:
+### Raid_TNT_OwnerIsOFF_Building_Door_Tier1
 
-* Item: class name of raid tool to break in improved house door
-* DamagePerHitWhenOwnerIsON: required time to destroy house house lock when owner is on
-* DamagePerHitWhenOwnerIsOFF: required time to destroy house house lock when owner is off
+takes value in range from 0 to 1(non-enhanced doors, owner is OFF server)
 
+### Raid_TNT_OwnerIsOFF_Building_Door_Tier2
 
+takes value in range from 0 to 1(enhanced doors, owner is OFF server)
 
+### Override_Raid_TNT_BaseBuilding
+
+object array to override default basebuilding settings. Where object has these variables:
+
+* Name - class name of structure (e.g. Fence)
+* OwnerON - float value in range from 0 to 1. E.g.: 1 = 1 TNT, 0.5 = 2 TNT, 0.25 = 4 TNT etc.
+* OwnerOFF - float value in range from 0 to 1
