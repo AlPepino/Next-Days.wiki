@@ -130,3 +130,5 @@ object array to override default basebuilding settings. Where object has these v
 * Name - class name of structure (e.g. Fence)
 * OwnerON - float value in range from 0 to 1. E.g.: 1 = 1 TNT, 0.5 = 2 TNT, 0.25 = 4 TNT etc.
 * OwnerOFF - float value in range from 0 to 1
+
+Note: default values for vanilla Fence is 1 / 0.5 (OwnerON /OwnerOFF). Default values for vanilla Watchtowr is 0.5 / 0.25 (OwnerON /OwnerOFF). Any other structures are set to 1/1.
