@@ -56,6 +56,10 @@ takes any positive integer which represents player's deposit limit.
 
 takes any positive integer which represents player's loan limit. Final loan limit is determined by minimal value of PlayerLoanLimit and BankLoanLimitPerAssets.  
 
+### DisableExchange 
+
+takes 0/1 (enable/disable) exchange option in ATM
+
 ### NoKeyForBoughtVehicle
 
 takes values 0/1, disable/enable spawning vehicle key when buing some car.
@@ -71,6 +75,10 @@ takes values 0/1, disable/enable showing available items in trader stock.
 ### ShowItemsWithNoStock
 
 takes values 0/1, disable/enable showing goods in case of zero stock.
+
+### ShowItemsNotTradeable
+
+takes values 0/1 (disable/enable) showing items in shop which I can't trade
 
 ### FoodRaw
 
