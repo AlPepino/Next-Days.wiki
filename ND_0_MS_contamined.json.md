@@ -75,4 +75,4 @@ takes any positive integer which represents minimal radiation strength to start 
 
 takes any positive real number. 
 
-> Final damage to attachment = ( RadiationLimitDegradingAttachments - RADIATION ) ^ DamageToAttachmentsExponent * DamageToAttachmentsCoef.
+> Final damage to attachment = (  RADIATION - RadiationLimitDegradingAttachments ) ^ DamageToAttachmentsExponent * DamageToAttachmentsCoef.
