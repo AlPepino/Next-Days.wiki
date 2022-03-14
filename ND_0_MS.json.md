@@ -22,9 +22,25 @@ takes values 0/1, disable/enable zooming map to your current position. Most prob
 
 takes values 0/1, disable/enable showing dangerous/safe mission radius in map
 
-### ShowMissionRadius
+### LabelOfSafeZone
 
 takes string value, which represents label for safe zone area. Leaving empty disable this option.
+
+### DamageSpawnedVehiclesInMission
+
+takes values 0/1, disable/enable damaging of spawned mission vehicle
+
+### DeleteDeadMissionAI
+
+0/1 (disable/enable) dead AI deleting when mission is despawned (default is 1)
+
+### DeleteAliveMissionAI
+
+0/1 (disable/enable) alive AI deleting when mission is despawned (default is 0)
+
+### AllowedRatioAliveMissionAI
+
+float value in range from 0 to 1 representing ratio of alive AI to fulfill mission condition
 
 ### EnableSafePosition
 
