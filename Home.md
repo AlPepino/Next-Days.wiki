@@ -22,6 +22,7 @@ Main project changes bringing more compatibilities:
 
 **IF YOU LIKE IT OR WANNA SUPPORT FURTHER DEVELOPMENTS - [DONATE](https://paypal.me/AlPepino?locale.x=cs_CZ) , THANKS.**
 
+[![PATREON](https://i.imgur.com/ycbVUqr.png)](https://www.patreon.com/AlPepino)
 [![DONATE](https://i.imgur.com/jRadwdM.png)](https://paypal.me/AlPepino?locale.x=cs_CZ) 
 
 **NO REUPLOADS OR REPACKING ALLOWED. DO NOT EVEN ASK FOR IT. THE ANSWER IS NO**
