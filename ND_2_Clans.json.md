@@ -33,3 +33,7 @@ takes values 0/1, disable/enable
 ### Enable3rdPersonCameraAtSafeZone
 
 takes values 0/1, disable/enable 
+
+### SplitQuestReward
+
+takes values 0/1, disable/enable splitting gained reputation EXP from quest among the teammate
