@@ -2,6 +2,10 @@
 
 takes values 0/1, disable/enable hall of fame
 
+### StoreLastSessionInHoF
+
+takes values 0/1, disable/enable tracking just reached delta reputation unlike the whole reputation
+
 ### MaxCountRecords
 
 takes number representing max count of records in hall of fame
