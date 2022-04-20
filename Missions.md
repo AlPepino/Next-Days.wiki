@@ -61,7 +61,7 @@ takes number from 0 to X. Where X means minimal players on server for spawning t
 
 ### conditionMaxPlayers 
 
-takes number from 0 to X. Where X means maximum players on server for spawning this mission (spawn conditions)
+takes number from 0 to X. Where X means maximum players on server for spawning this mission (spawn conditions). Also mission is despawned when  count of players exceeds this threshold
  
 ### missionRespawn 
 
