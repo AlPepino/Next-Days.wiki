@@ -1,3 +1,7 @@
+### EnableGainedReputationNotification
+
+takes values 0/1, disable/enable gained reputation notification
+
 ### SecureReachedSkill
 
 takes values 0/1, disable/enable saving character progress when died. 1 means there is no need to posses life insurance
