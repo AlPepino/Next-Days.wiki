@@ -18,13 +18,21 @@ takes string array which represent className of mask enabling consuming while we
 
 takes 0/1 values. 1 enables raising zombie from dead player's body
 
+### RuinDroppedAttch
+
+takes values from 0 to 1. 1 means ruining attachment which can't be transferred on zombie's body. And 0.5 means 50% damage to this item
+
+### AttchLifeTime
+
+it represents life time of dropped player's attachment in seconds
+
+### ZombieLifeTime
+
+it represents life time of raised zombie in seconds
+
 ### DeadBodyLifeTime
 
 takes positive integer. 0 disables this feature. All above 0 means time in second when the unchanged body will be deleted (just for server performance) 
-
-### RuinDroppedAttch
-
-takes 0/1 values. 1 means ruining attachment which can't be transferred on zombie's body
 
 ### MaleZombies
 
