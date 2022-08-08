@@ -65,6 +65,10 @@ takes real number representing ratio for changing prices in case of bandit chara
 
 takes integer representing ID of Central Stock, useful for sharing supplies is among traders. Value > 0 set enable this feature. Same ID should be set at others trader of course either. 
 
+### NoReputationRequirementsWhileBuying
+
+it takes value 0/1. Value 1 means no reputation requirements while selling items to trader.
+
 ### Stock
 
 takes mapped integer array. The key is a className of item. The element represents count item on stock. Trader can only buy/sell items which is declared it this array. This array is declared according setting trader in mission ([Example_Trader.json](https://github.com/AlPepino/Next-Days/wiki/Example_Trader.json)). You can also add item manually here.
